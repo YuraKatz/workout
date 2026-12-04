@@ -1370,7 +1370,7 @@
       "date": "2026-12-04",
       "workout": "B",
       "variant": "Friday_B_plus",
-      "status": "in_progress",
+      "status": "completed",
       "source_quality": "direct_chat_log",
       "exercises": [
         {
@@ -1460,10 +1460,25 @@
               "reps": 10
             }
           ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 15
+            },
+            {
+              "weight_kg": 51,
+              "reps": 10
+            }
+          ]
         }
       ],
       "planned_extra_sets": 2,
-      "note": "В зале, начало занятия; дополнительные два подхода на спину — по самочувствию и доступному подтверждённому тренажёру. До первого подхода результатов нет."
+      "note": "В зале, начало занятия; дополнительные два подхода на спину — по самочувствию и доступному подтверждённому тренажёру. До первого подхода результатов нет.",
+      "completed_working_sets": 16,
+      "completed_at": "2026-12-04"
     }
   ],
   "recording_rules": {
