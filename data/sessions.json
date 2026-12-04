@@ -1434,6 +1434,19 @@
               "reps": 15
             }
           ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 15
+            },
+            {
+              "weight_kg": 38,
+              "reps": 15
+            }
+          ]
         }
       ],
       "planned_extra_sets": 2,
