@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "timezone": "Asia/Jerusalem",
+  "source_of_truth": {
+    "full_set_history": "data/sessions.json",
+    "program": "data/program.json",
+    "exercises": "data/exercises.json",
+    "equipment": "data/equipment.json",
+    "date_only_legacy_history": "data/legacy_attendance.json"
+  },
+  "last_completed_session": {
+    "date": "2026-12-02",
+    "workout": "A",
+    "status": "completed",
+    "work_sets": 15,
+    "notes": "В Chest Press первый рабочий подход укороченный ROM; следующие 2 подхода обычный ROM."
+  },
+  "in_progress_session": null,
+  "next_planned_session": {
+    "date": "2026-12-04",
+    "workout": "B",
+    "kind": "Friday_B_plus",
+    "status": "planned_no_sets_reported",
+    "base_working_sets": 14,
+    "optional_additional_sets": 2,
+    "focus": "спина",
+    "first_exercise": "assisted_pullup_gravitron",
+    "first_exercise_target": "помощь 52 кг × 10–12, 3 рабочих подхода",
+    "option_note": "Дополнительный High Row или вертикальная тяга — только после подтверждения доступного станка. Не считать новые тренажёры опробованными."
+  },
+  "continuity_rules": [
+    "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
+    "Плановую дату считать лишь ориентиром; если пользователь вернулся позже, уточнять фактически выполненные тренировки; не помечать занятие завершённым без подходов.",
+    "После каждого сообщения с подходами немедленно обновлять data/sessions.json с текущим SHA, сохраняя весь архив; при незавершённом занятии status=in_progress.",
+    "По завершении status=completed, затем обновить этот state.json; журнал подходов авторитетнее, если файлы противоречат.",
+    "Ни один подход, дата, тренажёр или настройка не заполняются по догадке.",
+    "Пользователь обычно диктует веса × повторения и хочет короткий ответ с итогом и следующим упражнением."
+  ],
+  "pending_topics": [
+    "Составить фото-каталог реальных тренажёров зала: фото и модель пока отсутствуют, получать у пользователя при необходимости; публичную загрузку личных фото обсуждать отдельно.",
+    "Новые High Row и наклонный Chest Press пока не подтверждены наличием в зале.",
+    "Сила хвата/рукопожатия обсуждалась, но упражнения в программу ещё не включены."
+  ],
+  "privacy": "Репозиторий публичный. Не хранить в нём медицинские сведения, снимки людей, личные идентификаторы или конфиденциальные заметки."
+}
