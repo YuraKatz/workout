@@ -1,0 +1,739 @@
+{
+  "schema_version": 1,
+  "units": "kg",
+  "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
+  "updated_through": "2026-12-02",
+  "sessions": [
+    {
+      "date": "2026-11-17",
+      "workout": "A",
+      "exercises": [
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 27,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "weight_kg": 42,
+              "reps": 13
+            },
+            {
+              "weight_kg": 42,
+              "reps": 13
+            },
+            {
+              "weight_kg": 42,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_cable_row",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 10
+            },
+            {
+              "weight_kg": 58,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "barbell_back_squat",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "warmup": true
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "pec_deck_chest",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 15
+            },
+            {
+              "weight_kg": 38,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "scaption_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 2.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 13
+            },
+            {
+              "weight_kg": 45,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "curved_bar_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 58,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "preacher_curl",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 13
+            },
+            {
+              "weight_kg": 30,
+              "reps": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "workout": "B",
+      "exercises": [
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 10
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 13
+            },
+            {
+              "weight_kg": 70,
+              "reps": 13
+            },
+            {
+              "weight_kg": 70,
+              "reps": 13
+            }
+          ],
+          "note": "70 кг — суммарный вес, обе руки"
+        },
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 42,
+              "reps": 12
+            },
+            {
+              "weight_kg": 42,
+              "reps": 12
+            }
+          ],
+          "note": "Субъективно тяжело"
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "sets": [
+            {
+              "weight_kg": 24,
+              "reps": 16
+            },
+            {
+              "weight_kg": 31,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "preacher_curl",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15
+            },
+            {
+              "weight_kg": 30,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 15
+            },
+            {
+              "weight_kg": 45,
+              "reps": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "workout": "A",
+      "exercises": [
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 42,
+              "reps": 13
+            },
+            {
+              "weight_kg": 42,
+              "reps": 13
+            },
+            {
+              "weight_kg": 42,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_cable_row",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 13
+            },
+            {
+              "weight_kg": 65,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "exercise_id": "scaption_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 2.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "pec_deck_chest",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 15
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "barbell_back_squat",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 15
+            },
+            {
+              "weight_kg": 45,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "preacher_curl",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "workout": "B",
+      "exercises": [
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 9
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 7
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 15
+            },
+            {
+              "weight_kg": 70,
+              "reps": 15
+            },
+            {
+              "weight_kg": 70,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 42,
+              "reps": 15
+            },
+            {
+              "weight_kg": 42,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 15
+            },
+            {
+              "weight_kg": 38,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "preacher_curl",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 6
+            },
+            {
+              "weight_kg": 35,
+              "reps": 6
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 15
+            },
+            {
+              "weight_kg": 51,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "workout": "A",
+      "note": "Нагрузку на основные упражнения снизили по фактической работоспособности. Присед пропущен. Пользователь самостоятельно сделал больше подходов Scaption и аксессуаров.",
+      "exercises": [
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 27,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "weight_kg": 42,
+              "reps": 12
+            },
+            {
+              "weight_kg": 42,
+              "reps": 9
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_cable_row",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "pec_deck_chest",
+          "sets": [
+            {
+              "weight_kg": 31,
+              "reps": 15
+            },
+            {
+              "weight_kg": 31,
+              "reps": 15
+            },
+            {
+              "weight_kg": 31,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "scaption_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 2.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "lying_ez_triceps_extension",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15
+            },
+            {
+              "weight_kg": 25,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_dumbbell_curl",
+          "sets": [
+            {
+              "weight_kg": 7.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 7.5,
+              "reps": 10
+            },
+            {
+              "weight_kg": 7.5,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "workout": "B",
+      "exercises": [
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "sets": [
+            {
+              "weight_kg": 75,
+              "reps": 12
+            },
+            {
+              "weight_kg": 75,
+              "reps": 12
+            },
+            {
+              "weight_kg": 75,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12
+            },
+            {
+              "weight_kg": 42,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 12
+            },
+            {
+              "weight_kg": 38,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exercise_id": "preacher_curl",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15
+            },
+            {
+              "weight_kg": 30,
+              "reps": 11
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 15
+            },
+            {
+              "weight_kg": 51,
+              "reps": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "workout": "A",
+      "exercises": [
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 15,
+              "warmup": true
+            },
+            {
+              "weight_kg": 42,
+              "reps": 15,
+              "note": "Укороченная амплитуда"
+            },
+            {
+              "weight_kg": 42,
+              "reps": 15
+            },
+            {
+              "weight_kg": 42,
+              "reps": 15
+            }
+          ],
+          "note": "Последние два рабочих подхода с привычной амплитудой"
+        },
+        {
+          "exercise_id": "seated_cable_row",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 15
+            },
+            {
+              "weight_kg": 65,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "barbell_back_squat",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "weight_kg": 50,
+              "reps": 10
+            },
+            {
+              "weight_kg": 50,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "pec_deck_chest",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 15
+            },
+            {
+              "weight_kg": 45,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "scaption_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 2.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "lying_ez_triceps_extension",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_dumbbell_curl",
+          "sets": [
+            {
+              "weight_kg": 7.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 7.5,
+              "reps": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
