@@ -1421,6 +1421,19 @@
           ],
           "attachment_id": "ergonomic_angled_lat_pulldown_bar_20261204",
           "note": "Эргономичная широкая угловая рукоятка (по фото 04.12)"
+        },
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 42,
+              "reps": 12
+            },
+            {
+              "weight_kg": 42,
+              "reps": 15
+            }
+          ]
         }
       ],
       "planned_extra_sets": 2,
