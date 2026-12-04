@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "goal": "Гипертрофия верха тела: грудь, широкая/толстая спина, руки; ноги поддерживать",
+  "schedule": {
+    "days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "rotation": "A/B попеременно; последняя завершённая тренировка 2026-12-02 = A, следующая = B",
+    "friday": "Главная тренировка недели: опционально +2 рабочих подхода на целевую мышечную группу, только при нормальном восстановлении"
+  },
+  "workouts": {
+    "A": {
+      "focus": "Грудь",
+      "exercises": [
+        {
+          "id": "chest_press_machine",
+          "sets": 3,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": 42
+        },
+        {
+          "id": "seated_cable_row",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": 65
+        },
+        {
+          "id": "barbell_back_squat",
+          "sets": 2,
+          "target_reps": [
+            10,
+            12
+          ],
+          "last_working_kg": 50
+        },
+        {
+          "id": "pec_deck_chest",
+          "sets": 2,
+          "target_reps": [
+            12,
+            15
+          ],
+          "last_working_kg": [
+            38,
+            45
+          ]
+        },
+        {
+          "id": "scaption_dumbbell",
+          "sets": 2,
+          "target_reps": [
+            12,
+            15
+          ],
+          "last_working_kg": [
+            2.5,
+            5
+          ]
+        },
+        {
+          "id": "lying_ez_triceps_extension",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": [
+            20,
+            25
+          ]
+        },
+        {
+          "id": "incline_dumbbell_curl",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": 7.5
+        }
+      ]
+    },
+    "B": {
+      "focus": "Спина",
+      "exercises": [
+        {
+          "id": "assisted_pullup_gravitron",
+          "sets": 3,
+          "target_reps": [
+            8,
+            12
+          ],
+          "last_assistance_kg": 52
+        },
+        {
+          "id": "chest_supported_row",
+          "sets": 3,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": 75
+        },
+        {
+          "id": "chest_press_machine",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": [
+            35,
+            42
+          ]
+        },
+        {
+          "id": "reverse_pec_deck",
+          "sets": 2,
+          "target_reps": [
+            12,
+            15
+          ],
+          "last_working_kg": 38
+        },
+        {
+          "id": "preacher_curl",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": 30
+        },
+        {
+          "id": "rope_triceps_pushdown",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "last_working_kg": [
+            45,
+            51
+          ]
+        }
+      ]
+    }
+  },
+  "friday_B_plus": {
+    "status": "candidate_not_yet_confirmed",
+    "extra_sets": 2,
+    "possible_extra_exercise_ids": [
+      "high_row_machine",
+      "lat_pulldown"
+    ],
+    "notes": "Дополнительные 2 подхода на спину; новые High Row и наклонный Chest Press, молотковые сгибания пока только предложены, оборудование и веса не проверены. Не заменять всю программу автоматически."
+  },
+  "rules": [
+    "Подходы наращивать только при нормальном самочувствии; если временно снизилась сила, снижать вес и при необходимости объём",
+    "Стандартизировать амплитуду для сравнения прогресса; только комфортная и безболезненная амплитуда",
+    "Присед для поддержания ног, не приоритет гипертрофии",
+    "Отдых на тяжёлых тягах 2–3 минуты, на аксессуарах 90–120 секунд",
+    "В журнал записывать реальные подходы; отличать вес тренажёра, помощь гравитрона и вес каждой гантели"
+  ]
+}
