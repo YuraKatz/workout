@@ -10,30 +10,22 @@
     "date_only_legacy_history": "data/legacy_attendance.json"
   },
   "last_completed_session": {
-    "date": "2026-12-02",
-    "workout": "A",
-    "status": "completed",
-    "work_sets": 15,
-    "notes": "В Chest Press первый рабочий подход укороченный ROM; следующие 2 подхода обычный ROM."
-  },
-  "in_progress_session": {
     "date": "2026-12-04",
     "workout": "B",
     "variant": "Friday_B_plus",
-    "last_saved_exercise": "preacher_curl",
-    "last_saved_set": 2,
-    "working_sets_saved": 14
+    "status": "completed",
+    "work_sets": 16,
+    "notes": "8 рабочих подходов на спину, затем Chest Press, задняя дельта, бицепс, трицепс"
   },
+  "in_progress_session": null,
   "next_planned_session": {
-    "date": "2026-12-04",
-    "workout": "B",
-    "kind": "Friday_B_plus",
-    "status": "in_progress",
-    "first_exercise": "assisted_pullup_gravitron",
-    "first_exercise_target": "помощь 52 кг × 10–12, 3 подхода",
-    "base_working_sets": 14,
-    "optional_additional_sets": 2,
-    "next_exercise": "rope_triceps_pushdown"
+    "date": "2026-12-07",
+    "workout": "A",
+    "kind": "standard",
+    "status": "planned_no_sets_reported",
+    "base_working_sets": 15,
+    "focus": "грудь",
+    "first_exercise": "chest_press_machine"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
