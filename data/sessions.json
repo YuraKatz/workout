@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-02",
+  "updated_through": "2026-12-04",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -1365,6 +1365,16 @@
       ],
       "status": "completed",
       "source_quality": "direct_chat_log"
+    },
+    {
+      "date": "2026-12-04",
+      "workout": "B",
+      "variant": "Friday_B_plus",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": [],
+      "planned_extra_sets": 2,
+      "note": "В зале, начало занятия; дополнительные два подхода на спину — по самочувствию и доступному подтверждённому тренажёру. До первого подхода результатов нет."
     }
   ],
   "recording_rules": {
