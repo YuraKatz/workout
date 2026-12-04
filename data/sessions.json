@@ -1447,6 +1447,19 @@
               "reps": 15
             }
           ]
+        },
+        {
+          "exercise_id": "preacher_curl",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 11
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10
+            }
+          ]
         }
       ],
       "planned_extra_sets": 2,
