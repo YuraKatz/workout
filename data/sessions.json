@@ -1406,6 +1406,21 @@
               "reps": 13
             }
           ]
+        },
+        {
+          "exercise_id": "lat_pulldown",
+          "sets": [
+            {
+              "weight_kg": 58,
+              "reps": 12
+            },
+            {
+              "weight_kg": 52,
+              "reps": 12
+            }
+          ],
+          "attachment_id": "ergonomic_angled_lat_pulldown_bar_20261204",
+          "note": "Эргономичная широкая угловая рукоятка (по фото 04.12)"
         }
       ],
       "planned_extra_sets": 2,
