@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "scope": "Каталог реально увиденного и использованного оборудования. Статусы confirmed_used/unverified, без выдуманных моделей или фотографий.",
+  "status_definitions": {
+    "confirmed_used": "Есть фактические подходы или пользователь показывал/подтвердил",
+    "unverified": "Предположено, но не подтверждено пользователем"
+  },
+  "fields_to_capture_in_gym": [
+    "фото конкретного станка (только после отдельного согласия на публичную загрузку)",
+    "бренд/модель",
+    "тип нагрузки: плитки/блины, общий/на руку/помощь",
+    "высота сиденья и положения рукояток",
+    "комфортная амплитуда",
+    "доступные шаги веса",
+    "название и расположение в зале"
+  ],
+  "equipment": [
+    {
+      "id": "gravitron",
+      "display_name": "Гравитрон (подтягивания с помощью)",
+      "kind": "machine",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "assisted_pullup_gravitron"
+      ],
+      "load_model": "assistance_kg",
+      "observed": [
+        "-58 кг × 12",
+        "-52 кг × 12 × 3"
+      ],
+      "settings": {
+        "pad_height": null,
+        "grip": null
+      },
+      "photo_path": null,
+      "notes": "Меньше помощь = тяжелее. Пользователь пишет «-52×12»."
+    },
+    {
+      "id": "chest_supported_row",
+      "display_name": "Тяга с опорой грудью",
+      "kind": "plate_loaded_machine",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "chest_supported_row"
+      ],
+      "load_model": "total_weight_both_sides_kg",
+      "observed": [
+        "70 кг × 15 × 3",
+        "75 кг × 12 × 3"
+      ],
+      "settings": {
+        "seat_height": null,
+        "grip": null,
+        "arm_position": null
+      },
+      "photo_path": null,
+      "notes": "70 кг означает 35+35 кг суммарно, обе руки одновременно; не путать с весом на одну сторону."
+    },
+    {
+      "id": "seated_cable_row",
+      "display_name": "Горизонтальная тяга блока",
+      "kind": "cable",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "seated_cable_row"
+      ],
+      "load_model": "machine_stack_kg",
+      "observed": [
+        "65 кг × 15 × 2"
+      ],
+      "settings": {
+        "handle": null,
+        "seat": null
+      },
+      "photo_path": null,
+      "notes": "Не путать с тягой с опорой грудью."
+    },
+    {
+      "id": "chest_press",
+      "display_name": "Chest Press — жим в тренажёре",
+      "kind": "machine",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "chest_press_machine"
+      ],
+      "load_model": "machine_marked_kg",
+      "observed": [
+        "42 кг × 15 × 3"
+      ],
+      "settings": {
+        "seat_height": null,
+        "back_limit": null,
+        "normal_rom_reference": "обычная комфортная амплитуда; 2026-12-02 первый рабочий подход был с укороченной"
+      },
+      "photo_path": null,
+      "notes": "При сравнении рекордов учитывать амплитуду: 02.12 первый подход 42×15 был укороченным."
+    },
+    {
+      "id": "pec_deck",
+      "display_name": "Бабочка / Pec Deck на грудь",
+      "kind": "machine",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "pec_deck_chest"
+      ],
+      "load_model": "machine_stack_kg",
+      "observed": [
+        "38 кг × 15",
+        "45 кг × 15"
+      ],
+      "settings": {
+        "seat_height": null,
+        "grip": null
+      },
+      "photo_path": null,
+      "notes": "Обычная бабочка: сведение рук перед собой на грудь."
+    },
+    {
+      "id": "reverse_pec_deck",
+      "display_name": "Обратная бабочка — задняя дельта",
+      "kind": "machine",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "reverse_pec_deck"
+      ],
+      "load_model": "machine_stack_kg",
+      "observed": [
+        "38 кг × 15 × 2"
+      ],
+      "settings": {
+        "seat_height": null,
+        "grip": null
+      },
+      "photo_path": null,
+      "notes": "Может быть тем же физическим станком, что Pec Deck; не объединять до проверки."
+    },
+    {
+      "id": "squat_rack",
+      "display_name": "Стойка для приседа со штангой",
+      "kind": "rack",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "barbell_back_squat"
+      ],
+      "load_model": "total_barbell_kg",
+      "observed": [
+        "40 кг × 15",
+        "50 кг × 10 × 2"
+      ],
+      "settings": {
+        "safety_pin_height": null,
+        "bar_position": "высоко на трапециях (не на шее)"
+      },
+      "photo_path": null,
+      "notes": "Пользователь всегда приседает без подушки; не навязывать накладку. Не занимать стойку надолго, если она занята — менять порядок."
+    },
+    {
+      "id": "v_squat",
+      "display_name": "V-Squat leverage machine",
+      "kind": "machine",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "v_squat_machine"
+      ],
+      "load_model": "machine_reported_kg",
+      "observed": [
+        "130 кг × 12 × 2"
+      ],
+      "settings": {
+        "foot_position": null
+      },
+      "photo_path": null,
+      "notes": "Исторически использовался; сейчас обычный присед со штангой предпочтительнее."
+    },
+    {
+      "id": "preacher_bench",
+      "display_name": "Скамья Скотта",
+      "kind": "bench",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "preacher_curl"
+      ],
+      "load_model": "reported_total_kg",
+      "observed": [
+        "30 кг × 15 × 2",
+        "35 кг × 6 × 2"
+      ],
+      "settings": {
+        "bench_height": null
+      },
+      "photo_path": null,
+      "notes": "Переход 30→35 кг большой (+16,7%); промежуточного 32 кг у пользователя нет."
+    },
+    {
+      "id": "incline_bench",
+      "display_name": "Регулируемая наклонная скамья",
+      "kind": "bench",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "incline_dumbbell_curl"
+      ],
+      "load_model": "weight_per_dumbbell_kg",
+      "observed": [
+        "7,5 кг × 15 × 2"
+      ],
+      "settings": {
+        "back_angle_deg_approx": "50–60"
+      },
+      "photo_path": null,
+      "notes": "Фото скамьи пользователь показывал 27.11; угол для бицепса подтверждён."
+    },
+    {
+      "id": "dumbbells",
+      "display_name": "Гантели",
+      "kind": "free_weights",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "scaption_dumbbell",
+        "incline_dumbbell_curl",
+        "hammer_curl_dumbbell"
+      ],
+      "load_model": "per_dumbbell_kg",
+      "observed": [
+        "2,5 кг × 15",
+        "5 кг × 15",
+        "7,5 кг × 15"
+      ],
+      "settings": {
+        "available_increments_kg": null
+      },
+      "photo_path": null,
+      "notes": "Молотковые сгибания пока не подтверждены как выполненные; только оборудование доступно."
+    },
+    {
+      "id": "ez_bar_bench",
+      "display_name": "EZ-гриф и горизонтальная скамья",
+      "kind": "free_weights",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "lying_ez_triceps_extension"
+      ],
+      "load_model": "reported_total_weight_kg",
+      "observed": [
+        "20 кг × 15",
+        "25 кг × 15"
+      ],
+      "settings": {
+        "grip_width": null
+      },
+      "photo_path": null,
+      "notes": "Французский жим лёжа; не путать с разгибанием на блоке."
+    },
+    {
+      "id": "cable_rope",
+      "display_name": "Верхний блок с канатом",
+      "kind": "cable",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "rope_triceps_pushdown"
+      ],
+      "load_model": "machine_stack_kg",
+      "observed": [
+        "45 кг × 15",
+        "51 кг × 13"
+      ],
+      "settings": {
+        "rope_type": "rope",
+        "pulley_height": null
+      },
+      "photo_path": null,
+      "notes": "Для трицепса B; канат, НЕ прямая рукоятка."
+    },
+    {
+      "id": "cable_curved_handle",
+      "display_name": "Блок с изогнутой рукояткой",
+      "kind": "cable",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "curved_bar_triceps_pushdown"
+      ],
+      "load_model": "machine_stack_kg",
+      "observed": [
+        "58 кг × 10"
+      ],
+      "settings": {
+        "handle_type": "curved_bar"
+      },
+      "photo_path": null,
+      "notes": "Отдельный вид рукоятки, результат не считать PR каната."
+    },
+    {
+      "id": "lat_pulldown",
+      "display_name": "Вертикальная тяга блока (Lat Pulldown)",
+      "kind": "cable",
+      "status": "confirmed_used",
+      "exercise_ids": [
+        "lat_pulldown"
+      ],
+      "load_model": "machine_stack_kg",
+      "observed": [
+        "51 кг × 12 × 3"
+      ],
+      "settings": {
+        "handle": null,
+        "seat_height": null
+      },
+      "photo_path": null,
+      "notes": "Реально выполнялся 13.11; в новые B+ может войти вместо High Row."
+    },
+    {
+      "id": "high_row",
+      "display_name": "High Row",
+      "kind": "machine",
+      "status": "unverified",
+      "exercise_ids": [
+        "high_row_machine"
+      ],
+      "load_model": "unknown",
+      "observed": [],
+      "settings": {
+        "handle": null
+      },
+      "photo_path": null,
+      "notes": "Предложен на 04.12, но пользователь ещё не подтвердил наличие и не пробовал."
+    },
+    {
+      "id": "incline_chest_press",
+      "display_name": "Наклонный Chest Press",
+      "kind": "machine",
+      "status": "unverified",
+      "exercise_ids": [
+        "incline_chest_press_machine"
+      ],
+      "load_model": "unknown",
+      "observed": [],
+      "settings": {
+        "seat_height": null
+      },
+      "photo_path": null,
+      "notes": "Предложен на 04.12, но наличие и применимость к плечам не подтверждены."
+    }
+  ]
+}
