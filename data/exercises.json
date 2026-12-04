@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "units": "kg",
+  "weight_conventions": {
+    "assisted_pullup_gravitron": "assistance_kg = положительная величина помощи; чем меньше — тем тяжелее",
+    "chest_supported_row": "weight_kg = суммарный вес обеих сторон",
+    "scaption_dumbbell": "weight_kg = вес одной гантели",
+    "incline_dumbbell_curl": "weight_kg = вес одной гантели"
+  },
+  "exercises": [
+    {
+      "id": "chest_press_machine",
+      "name_ru": "Жим от груди в тренажёре",
+      "equipment": "machine",
+      "status": "confirmed"
+    },
+    {
+      "id": "seated_cable_row",
+      "name_ru": "Горизонтальная тяга блока",
+      "equipment": "cable",
+      "status": "confirmed"
+    },
+    {
+      "id": "barbell_back_squat",
+      "name_ru": "Присед со штангой",
+      "equipment": "barbell",
+      "status": "confirmed"
+    },
+    {
+      "id": "pec_deck_chest",
+      "name_ru": "Бабочка на грудь",
+      "equipment": "machine",
+      "status": "confirmed"
+    },
+    {
+      "id": "scaption_dumbbell",
+      "name_ru": "Scaption с гантелями",
+      "equipment": "dumbbells",
+      "status": "confirmed"
+    },
+    {
+      "id": "lying_ez_triceps_extension",
+      "name_ru": "Французский жим лёжа EZ",
+      "equipment": "ez_bar",
+      "status": "confirmed"
+    },
+    {
+      "id": "incline_dumbbell_curl",
+      "name_ru": "Подъём гантелей на бицепс на наклонной скамье",
+      "equipment": "dumbbells",
+      "status": "confirmed"
+    },
+    {
+      "id": "assisted_pullup_gravitron",
+      "name_ru": "Подтягивания в гравитроне",
+      "equipment": "machine",
+      "status": "confirmed"
+    },
+    {
+      "id": "chest_supported_row",
+      "name_ru": "Тяга с опорой грудью",
+      "equipment": "machine",
+      "status": "confirmed"
+    },
+    {
+      "id": "reverse_pec_deck",
+      "name_ru": "Обратная бабочка",
+      "equipment": "machine",
+      "status": "confirmed"
+    },
+    {
+      "id": "preacher_curl",
+      "name_ru": "Подъём на бицепс на скамье Скотта",
+      "equipment": "ez_bar",
+      "status": "confirmed"
+    },
+    {
+      "id": "rope_triceps_pushdown",
+      "name_ru": "Разгибание трицепса с канатом",
+      "equipment": "cable",
+      "status": "confirmed"
+    },
+    {
+      "id": "curved_bar_triceps_pushdown",
+      "name_ru": "Разгибание трицепса с изогнутой рукояткой",
+      "equipment": "cable",
+      "status": "confirmed"
+    },
+    {
+      "id": "lat_pulldown",
+      "name_ru": "Вертикальная тяга блока",
+      "equipment": "cable",
+      "status": "confirmed"
+    },
+    {
+      "id": "high_row_machine",
+      "name_ru": "High Row",
+      "equipment": "machine",
+      "status": "unverified"
+    },
+    {
+      "id": "incline_chest_press_machine",
+      "name_ru": "Наклонный Chest Press",
+      "equipment": "machine",
+      "status": "unverified"
+    },
+    {
+      "id": "hammer_curl_dumbbell",
+      "name_ru": "Молотковые сгибания",
+      "equipment": "dumbbells",
+      "status": "proposed"
+    }
+  ]
+}
