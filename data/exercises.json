@@ -115,8 +115,28 @@
       "name_ru": "V-Squat / рычажные приседания",
       "equipment": "machine",
       "status": "confirmed"
+    },
+    {
+      "id": "standing_t_bar_row",
+      "name_ru": "Т-образная тяга стоя с платформы",
+      "equipment": "plate_loaded_machine",
+      "status": "seen_not_tried",
+      "equipment_id": "standing_t_bar_row_platform"
+    },
+    {
+      "id": "seated_chest_pad_row_stack",
+      "name_ru": "Горизонтальная тяга сидя с грудным упором (стек)",
+      "equipment": "selectorized_machine",
+      "status": "seen_not_tried",
+      "equipment_id": "seated_chest_pad_row_stack"
     }
   ],
   "updated_at": "2026-12-04",
-  "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось."
+  "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось.",
+  "status_definitions": {
+    "confirmed": "Выполнялось или подтверждено",
+    "unverified": "Не подтверждено наличие",
+    "proposed": "Только идея",
+    "seen_not_tried": "Станок показан на фото, подходы ещё не записаны"
+  }
 }
