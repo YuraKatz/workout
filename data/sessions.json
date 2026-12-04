@@ -1372,7 +1372,25 @@
       "variant": "Friday_B_plus",
       "status": "in_progress",
       "source_quality": "direct_chat_log",
-      "exercises": [],
+      "exercises": [
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            }
+          ]
+        }
+      ],
       "planned_extra_sets": 2,
       "note": "В зале, начало занятия; дополнительные два подхода на спину — по самочувствию и доступному подтверждённому тренажёру. До первого подхода результатов нет."
     }
