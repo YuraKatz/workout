@@ -289,8 +289,7 @@
               "weight_kg": 5,
               "reps": 12
             }
-          ],
-          "note": "Отмечено отсутствие дискомфорта"
+          ]
         },
         {
           "exercise_id": "rope_triceps_pushdown",
@@ -419,7 +418,7 @@
       "date": "2026-11-13",
       "workout": "return_session",
       "source_quality": "chat_summary",
-      "note": "Возвращение к тренировкам после перерыва; необычный порядок упражнений, не регулярная A/B",
+      "note": "Возвращение к тренировкам после перерыва; необычный порядок упражнений.",
       "exercises": [
         {
           "exercise_id": "chest_press_machine",
