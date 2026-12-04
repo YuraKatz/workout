@@ -20,9 +20,9 @@
     "date": "2026-12-04",
     "workout": "B",
     "variant": "Friday_B_plus",
-    "last_saved_exercise": "chest_supported_row",
-    "last_saved_set": 3,
-    "working_sets_saved": 6
+    "last_saved_exercise": "lat_pulldown",
+    "last_saved_set": 2,
+    "working_sets_saved": 8
   },
   "next_planned_session": {
     "date": "2026-12-04",
@@ -33,7 +33,7 @@
     "first_exercise_target": "помощь 52 кг × 10–12, 3 подхода",
     "base_working_sets": 14,
     "optional_additional_sets": 2,
-    "next_exercise": "lat_pulldown"
+    "next_exercise": "chest_press_machine"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
