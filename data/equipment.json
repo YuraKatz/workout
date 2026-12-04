@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-04",
-  "scope": "Каталог увиденного и использованного оборудования; confirmed_seen на фото, confirmed_used с реальными подходами, unverified предположение. Не выдумывать модели и веса.",
+  "scope": "Каталог увиденного и использованного оборудования; confirmed_seen на фото, confirmed_used с реальными подходами, unverified предположение. Для нераспознанного назначения использовать описательный ID, не выдумывать упражнение.",
   "status_definitions": {
     "confirmed_used": "Есть фактические подходы или пользователь показывал/подтвердил",
     "unverified": "Предположено, но не подтверждено пользователем",
@@ -95,7 +95,8 @@
         "normal_rom_reference": "обычная комфортная амплитуда; 2026-12-02 первый рабочий подход был с укороченной"
       },
       "photo_path": null,
-      "notes": "При сравнении рекордов учитывать амплитуду: 02.12 первый подход 42×15 был укороченным."
+      "notes": "При сравнении рекордов учитывать амплитуду: 02.12 первый подход 42×15 был укороченным. Фото 4 из серии 04.12: видна маркировка CHEST PRESS на грузовом стеке. Возможно, это ранее используемая модель; требуется подтвердить соответствие.",
+      "photo_observed_on": "2026-12-04"
     },
     {
       "id": "pec_deck",
@@ -329,7 +330,7 @@
       "id": "incline_chest_press",
       "display_name": "Наклонный Chest Press",
       "kind": "machine",
-      "status": "unverified",
+      "status": "confirmed_seen",
       "exercise_ids": [
         "incline_chest_press_machine"
       ],
@@ -339,7 +340,8 @@
         "seat_height": null
       },
       "photo_path": null,
-      "notes": "Предложен на 04.12, но наличие и применимость к плечам не подтверждены."
+      "notes": "Фото 1 из серии 04.12: рычажный тренажёр с наклонённой спинкой/сиденьем и расходящимися рукоятками, предположительно наклонный жим с загрузкой блинов. Название и направление хода требуют проверки.",
+      "photo_observed_on": "2026-12-04"
     },
     {
       "id": "standing_t_bar_row_platform",
@@ -378,6 +380,74 @@
       "photo_path": null,
       "photo_observed_on": "2026-12-04",
       "notes": "Фото №2: сиденье, вертикальная подушка для грудной опоры и рукоятки для горизонтальной тяги, слева грузовой стек. Модель/бренд по фото не подтверждены. Это отдельный станок, а не прежняя тяга с блинами 75 кг."
+    },
+    {
+      "id": "standing_dual_lever_platform_20261204",
+      "display_name": "Стоячий двухрычажный тренажёр с платформами (назначение уточнить)",
+      "kind": "plate_loaded_machine",
+      "status": "confirmed_seen",
+      "exercise_ids": [],
+      "load_model": "plates_per_side_kg",
+      "observed": [],
+      "settings": {
+        "standing_platforms": 2,
+        "multiple_handles": true
+      },
+      "photo_path": null,
+      "photo_observed_on": "2026-12-04",
+      "notes": "Фото 2 из серии 04.12: две рифлёные платформы, центральная стойка, отдельные рычаги/рукоятки, втулки для блинов. Может оказаться разновидностью тяги High Row, но без этикетки функцию не подтверждаем."
+    },
+    {
+      "id": "seated_padded_lever_20261204",
+      "display_name": "Сидячий рычажный тренажёр с поперечной подушкой (назначение уточнить)",
+      "kind": "lever_machine",
+      "status": "confirmed_seen",
+      "exercise_ids": [],
+      "load_model": "unknown",
+      "observed": [],
+      "settings": {
+        "seat_visible": true,
+        "cross_padded_bar": true,
+        "vertical_grips": 2
+      },
+      "photo_path": null,
+      "photo_observed_on": "2026-12-04",
+      "notes": "Фото 3 из серии 04.12: горизонтальная подушка над/перед сиденьем, две вертикальные рукоятки, длинная направляющая и регулировочный красный фиксатор. Предположительно для ног или тягового движения; не назначать упражнение без проверки таблички."
+    },
+    {
+      "id": "plate_loaded_seated_chest_braced_20261204",
+      "display_name": "Рычажный тренажёр с сиденьем, грудной подушкой и блинами (назначение уточнить)",
+      "kind": "plate_loaded_machine",
+      "status": "confirmed_seen",
+      "exercise_ids": [],
+      "load_model": "plates_per_side_kg",
+      "observed": [],
+      "settings": {
+        "seated": true,
+        "chest_pad": true,
+        "footplates": true,
+        "multiple_grips": true
+      },
+      "photo_path": null,
+      "photo_observed_on": "2026-12-04",
+      "notes": "Фото 5 из серии 04.12: сиденье, вертикальная опорная подушка, две рукоятки и боковые втулки для блинов. Вероятно разновидность рычажной тяги, но не приписывать рабочие веса уже известного chest_supported_row до идентификации."
+    },
+    {
+      "id": "selectorized_upper_body_press_20261204",
+      "display_name": "Сидячий тренажёр верхней части тела с двумя рукоятками (тип уточнить)",
+      "kind": "selectorized_machine",
+      "status": "confirmed_seen",
+      "exercise_ids": [],
+      "load_model": "machine_stack_kg",
+      "observed": [],
+      "settings": {
+        "seat": true,
+        "back_rest": true,
+        "high_pivot_handles": true
+      },
+      "photo_path": null,
+      "photo_observed_on": "2026-12-04",
+      "notes": "Фото 6 из серии 04.12: сиденье, высокая спинка, две изогнутые рукоятки/рычаги, двухсекционный корпус стека. Возможно плечевой жим/бабочка, уточнить рисунок и направление движения."
     }
   ]
 }
