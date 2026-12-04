@@ -109,6 +109,14 @@
       "name_ru": "Молотковые сгибания",
       "equipment": "dumbbells",
       "status": "proposed"
+    },
+    {
+      "id": "v_squat_machine",
+      "name_ru": "V-Squat / рычажные приседания",
+      "equipment": "machine",
+      "status": "confirmed"
     }
-  ]
+  ],
+  "updated_at": "2026-12-04",
+  "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось."
 }
