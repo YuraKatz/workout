@@ -1493,6 +1493,18 @@
               "weight_kg": 27,
               "reps": 12,
               "warmup": true
+            },
+            {
+              "weight_kg": 42,
+              "reps": 12
+            },
+            {
+              "weight_kg": 42,
+              "reps": 12
+            },
+            {
+              "weight_kg": 42,
+              "reps": 12
             }
           ]
         }
