@@ -1483,7 +1483,7 @@
     {
       "date": "2026-12-07",
       "workout": "A",
-      "status": "in_progress",
+      "status": "completed",
       "source_quality": "direct_chat_log",
       "exercises": [
         {
@@ -1577,8 +1577,23 @@
               "reps": 15
             }
           ]
+        },
+        {
+          "exercise_id": "incline_dumbbell_curl",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 13
+            },
+            {
+              "weight_kg": 10,
+              "reps": 13
+            }
+          ]
         }
-      ]
+      ],
+      "completed_working_sets": 15,
+      "completed_at": "2026-12-07"
     }
   ],
   "recording_rules": {
