@@ -1507,6 +1507,19 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "seated_cable_row",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 15
+            },
+            {
+              "weight_kg": 65,
+              "reps": 15
+            }
+          ]
         }
       ]
     }
