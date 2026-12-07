@@ -1538,6 +1538,19 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "pec_deck_chest",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 15
+            },
+            {
+              "weight_kg": 45,
+              "reps": 15
+            }
+          ]
         }
       ]
     }
