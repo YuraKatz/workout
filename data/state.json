@@ -20,9 +20,9 @@
   "in_progress_session": {
     "date": "2026-12-07",
     "workout": "A",
-    "last_saved_exercise": "barbell_back_squat",
-    "last_saved_set": 3,
-    "working_sets_saved": 7,
+    "last_saved_exercise": "pec_deck_chest",
+    "last_saved_set": 2,
+    "working_sets_saved": 9,
     "warmup_sets_saved": 2
   },
   "next_planned_session": {
@@ -32,7 +32,7 @@
     "status": "in_progress",
     "base_working_sets": 15,
     "focus": "грудь",
-    "next_exercise": "pec_deck_chest"
+    "next_exercise": "scaption_dumbbell"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
