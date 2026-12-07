@@ -1551,6 +1551,19 @@
               "reps": 15
             }
           ]
+        },
+        {
+          "exercise_id": "scaption_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 2.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 5,
+              "reps": 20
+            }
+          ]
         }
       ]
     }
