@@ -1520,6 +1520,24 @@
               "reps": 15
             }
           ]
+        },
+        {
+          "exercise_id": "barbell_back_squat",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
         }
       ]
     }
