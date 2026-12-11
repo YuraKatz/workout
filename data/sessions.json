@@ -1635,6 +1635,19 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "chest_press_machine",
+          "sets": [
+            {
+              "weight_kg": 42,
+              "reps": 15
+            },
+            {
+              "weight_kg": 42,
+              "reps": 15
+            }
+          ]
         }
       ]
     }
