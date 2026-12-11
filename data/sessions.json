@@ -1618,6 +1618,23 @@
               "reps": 9
             }
           ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "sets": [
+            {
+              "weight_kg": 80,
+              "reps": 12
+            },
+            {
+              "weight_kg": 80,
+              "reps": 12
+            },
+            {
+              "weight_kg": 80,
+              "reps": 12
+            }
+          ]
         }
       ]
     }
