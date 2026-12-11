@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-07",
+  "updated_through": "2026-12-11",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -1594,6 +1594,32 @@
       ],
       "completed_working_sets": 15,
       "completed_at": "2026-12-07"
+    },
+    {
+      "date": "2026-12-11",
+      "workout": "B",
+      "variant": "Friday_B_standard_with_optional_extra",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": [
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 52,
+              "reps": 13
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 13
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 9
+            }
+          ]
+        }
+      ]
     }
   ],
   "recording_rules": {
