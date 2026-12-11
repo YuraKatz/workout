@@ -10,29 +10,22 @@
     "date_only_legacy_history": "data/legacy_attendance.json"
   },
   "last_completed_session": {
-    "date": "2026-12-07",
-    "workout": "A",
+    "date": "2026-12-11",
+    "workout": "B",
+    "variant": "standard",
     "status": "completed",
-    "work_sets": 15,
-    "notes": "Incline dumbbell curls increased from 7.5kg x15 x2 to 10kg x13 x2 (per dumbbell). Scaption 5kg x20."
+    "work_sets": 14,
+    "notes": "Гравитрон −52×13/13/9; тяга с опорой грудью 80×12×3; трицепс 45×15 и 51×12. Пятничный дополнительный объём не добавлялся."
   },
-  "in_progress_session": {
-    "date": "2026-12-11",
-    "workout": "B",
-    "variant": "Friday_B_standard_with_optional_extra",
-    "last_saved_exercise": "preacher_curl",
-    "last_saved_set": 2,
-    "working_sets_saved": 12
-  },
+  "in_progress_session": null,
   "next_planned_session": {
-    "date": "2026-12-11",
-    "workout": "B",
-    "kind": "Friday_B",
-    "status": "in_progress",
-    "base_working_sets": 14,
-    "optional_additional_sets": 2,
-    "focus": "спина",
-    "next_exercise": "rope_triceps_pushdown"
+    "date": "2026-12-14",
+    "workout": "A",
+    "kind": "standard",
+    "status": "planned_no_sets_reported",
+    "base_working_sets": 15,
+    "focus": "грудь",
+    "first_exercise": "chest_press_machine"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
