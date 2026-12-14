@@ -1755,6 +1755,21 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "lat_pulldown_close_neutral",
+          "attachment_id": "compact_ergonomic_lat_pulldown_grip_20261214",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 15
+            },
+            {
+              "weight_kg": 58,
+              "reps": 10
+            }
+          ],
+          "note": "Эргономичная компактная угловая рукоятка на фото 14.12; узкий/средний хват"
         }
       ]
     }
