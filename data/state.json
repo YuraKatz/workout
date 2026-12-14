@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-14",
   "timezone": "Asia/Jerusalem",
   "source_of_truth": {
     "full_set_history": "data/sessions.json",
@@ -21,11 +21,13 @@
   "next_planned_session": {
     "date": "2026-12-14",
     "workout": "A",
-    "kind": "standard",
+    "program_version": 2,
+    "kind": "ABC_trial_week_1",
     "status": "planned_no_sets_reported",
-    "base_working_sets": 15,
-    "focus": "грудь",
-    "first_exercise": "chest_press_machine"
+    "base_working_sets": 14,
+    "focus": "грудь, спина, бицепс",
+    "first_exercise": "smith_bench_press",
+    "fallback_first_exercise": "chest_press_machine"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
@@ -39,7 +41,20 @@
     "Составить фото-каталог реальных тренажёров зала: фото и модель пока отсутствуют, получать у пользователя при необходимости; публичную загрузку личных фото обсуждать отдельно.",
     "Новые High Row и наклонный Chest Press пока не подтверждены наличием в зале.",
     "Сила хвата/рукопожатия обсуждалась, но упражнения в программу ещё не включены.",
-    "11.12 тренер предложил альтернативную программу A/B/C (data/trainer_proposals/2026-12-11.json). Это предложение НЕ активировано; сравнить и согласовать изменения с пользователем перед заменой текущей A/B."
+    "A/B/C согласована как двухнедельная адаптированная проба. Программа тренера сохранена в data/trainer_proposals/2026-12-11.json; стандартная старая A/B в архиве. Проверять доступность Belt Squat и Smith Bench, начинать новые упражнения с лёгких проб."
   ],
-  "privacy": "Репозиторий публичный. Не хранить в нём медицинские сведения, снимки людей, личные идентификаторы или конфиденциальные заметки."
+  "privacy": "Репозиторий публичный. Не хранить в нём медицинские сведения, снимки людей, личные идентификаторы или конфиденциальные заметки.",
+  "training_program": {
+    "active": "ABC",
+    "status": "two_week_trial",
+    "start": "2026-12-14",
+    "next_after_A": "B",
+    "weekly_days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "program_path": "data/program.json",
+    "previous_program": "data/program_archive/2026-12-11_AB.json"
+  }
 }
