@@ -22,9 +22,9 @@
     "workout": "A",
     "program_version": 2,
     "variant": "ABC_trial_week_1",
-    "last_saved_exercise": "lat_pulldown_close_neutral",
+    "last_saved_exercise": "one_arm_dumbbell_row",
     "last_saved_set": 2,
-    "working_sets_saved": 9,
+    "working_sets_saved": 11,
     "warmup_sets_saved": 2
   },
   "next_planned_session": {
@@ -37,7 +37,7 @@
     "focus": "грудь, спина, бицепс",
     "first_exercise": "smith_bench_press",
     "fallback_first_exercise": "chest_press_machine",
-    "next_exercise": "one_arm_dumbbell_row"
+    "next_exercise": "hammer_curl_dumbbell"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
