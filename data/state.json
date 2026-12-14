@@ -22,9 +22,9 @@
     "workout": "A",
     "program_version": 2,
     "variant": "ABC_trial_week_1",
-    "last_saved_exercise": "pec_deck_chest",
+    "last_saved_exercise": "assisted_pullup_gravitron",
     "last_saved_set": 2,
-    "working_sets_saved": 5,
+    "working_sets_saved": 7,
     "warmup_sets_saved": 2
   },
   "next_planned_session": {
@@ -37,7 +37,7 @@
     "focus": "грудь, спина, бицепс",
     "first_exercise": "smith_bench_press",
     "fallback_first_exercise": "chest_press_machine",
-    "next_exercise": "assisted_pullup_gravitron"
+    "next_exercise": "lat_pulldown_close_neutral"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
