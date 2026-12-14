@@ -129,14 +129,75 @@
       "equipment": "selectorized_machine",
       "status": "seen_not_tried",
       "equipment_id": "seated_chest_pad_row_stack"
+    },
+    {
+      "id": "smith_bench_press",
+      "name_ru": "Жим лёжа в машине Смита",
+      "equipment": "smith_machine",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "lat_pulldown_close_neutral",
+      "name_ru": "Вертикальная тяга узким нейтральным хватом",
+      "equipment": "cable",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "one_arm_dumbbell_row",
+      "name_ru": "Тяга гантели одной рукой в наклоне",
+      "equipment": "dumbbells",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "low_cable_biceps_curl",
+      "name_ru": "Сгибания бицепса на нижнем блоке",
+      "equipment": "cable",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "belt_squat_machine",
+      "name_ru": "Присед с поясом (belt squat)",
+      "equipment": "belt_squat",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "romanian_deadlift_barbell",
+      "name_ru": "Румынская тяга со штангой",
+      "equipment": "barbell",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "standing_calf_raise",
+      "name_ru": "Подъём на носки стоя",
+      "equipment": "machine_or_dumbbell",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "lateral_raise_dumbbell",
+      "name_ru": "Махи гантелями в стороны",
+      "equipment": "dumbbells",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "face_pull_cable",
+      "name_ru": "Face Pull на верхнем блоке",
+      "equipment": "cable",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "incline_dumbbell_bench_press",
+      "name_ru": "Наклонный жим гантелей",
+      "equipment": "dumbbells",
+      "status": "planned_not_yet_logged"
     }
   ],
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-14",
   "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось.",
   "status_definitions": {
     "confirmed": "Выполнялось или подтверждено",
     "unverified": "Не подтверждено наличие",
     "proposed": "Только идея",
-    "seen_not_tried": "Станок показан на фото, подходы ещё не записаны"
+    "seen_not_tried": "Станок показан на фото, подходы ещё не записаны",
+    "planned_not_yet_logged": "Запланировано в A/B/C, но не выполнялось по текущему журналу; не приписывать рабочие веса"
   }
 }
