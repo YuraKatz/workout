@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-11",
+  "updated_through": "2026-12-14",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -1692,6 +1692,44 @@
       "completed_working_sets": 14,
       "completed_at": "2026-12-11",
       "note": "Стандартный объём B; дополнительные 2 пятничных подхода не включены после пропуска среды для восстановления."
+    },
+    {
+      "date": "2026-12-14",
+      "workout": "A",
+      "program_version": 2,
+      "variant": "ABC_trial_week_1",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": [
+        {
+          "exercise_id": "smith_bench_press",
+          "sets": [
+            {
+              "added_plate_weight_kg": 0,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "added_plate_weight_kg": 10,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "added_plate_weight_kg": 20,
+              "reps": 12
+            },
+            {
+              "added_plate_weight_kg": 30,
+              "reps": 12
+            },
+            {
+              "added_plate_weight_kg": 35,
+              "reps": 12
+            }
+          ],
+          "note": "Вес записан предварительно как суммарный добавленный вес блинов, БЕЗ неизвестного веса грифа Смита; уточнить, означают ли цифры суммарно или на сторону. Пустой гриф и 10 кг — подводящие, 20/30/35 кг — рабочие по исходной последовательности планирования; уточнить при необходимости."
+        }
+      ]
     }
   ],
   "recording_rules": {
