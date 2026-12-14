@@ -1742,6 +1742,19 @@
               "reps": 15
             }
           ]
+        },
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            },
+            {
+              "assistance_kg": 52,
+              "reps": 12
+            }
+          ]
         }
       ]
     }
