@@ -536,13 +536,15 @@
       "brand": "RealLeader USA",
       "model": "LD-1004",
       "kind": "dual_function_shoulder_machine",
-      "status": "confirmed_seen",
+      "status": "confirmed_used",
       "exercise_ids": [
         "lateral_raise_ld1004",
         "rear_deltoid_ld1004"
       ],
-      "load_model": "unknown_not_visible_in_photos",
-      "observed": [],
+      "load_model": "total_added_plates_both_sides_kg_excluding_lever",
+      "observed": [
+        "2026-12-16: lateral raise — 0 kg x12 (warmup); added plates 5 kg total x10 x2, last set one arm at a time"
+      ],
       "settings": {
         "mode_1": "lateral raise — средние дельты, по инструкции на шильдике",
         "mode_2": "rear deltoid — задние дельты, по инструкции на шильдике",
