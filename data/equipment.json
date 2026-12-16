@@ -529,6 +529,28 @@
       },
       "photo_path": null,
       "notes": "16.12.2026 подтверждено пользователем, что 4 подхода выполнены на Belt Squat. Вес грифа не относится к этому упражнению. Точная модель неизвестна."
+    },
+    {
+      "id": "realleader_ld1004_lateral_raise_rear_deltoid",
+      "display_name": "RealLeader USA LD-1004 — Lateral Raise / Rear Deltoid",
+      "brand": "RealLeader USA",
+      "model": "LD-1004",
+      "kind": "dual_function_shoulder_machine",
+      "status": "confirmed_seen",
+      "exercise_ids": [
+        "lateral_raise_ld1004",
+        "rear_deltoid_ld1004"
+      ],
+      "load_model": "unknown_not_visible_in_photos",
+      "observed": [],
+      "settings": {
+        "mode_1": "lateral raise — средние дельты, по инструкции на шильдике",
+        "mode_2": "rear deltoid — задние дельты, по инструкции на шильдике",
+        "setup": "Настройку и направления движения сверить с тренажёром перед первым подходом"
+      },
+      "photo_path": null,
+      "photo_observed_on": "2026-12-16",
+      "notes": "Пользователь показал две фотографии таблички одного станка с обозначением RealLeader USA LD-1004 LATERAL RAISE REAR DELTOID. Верхние рисунки показывают работу с боковым подъёмом рук, нижние — в наклоне для задних дельт. Не путать с Pec Deck и махами гантелями; пока нет рабочих весов и реального выполнения. Снимки не загружены в публичный репозиторий."
     }
   ]
 }
