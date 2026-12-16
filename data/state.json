@@ -23,11 +23,11 @@
     "workout": "B",
     "program_version": 2,
     "variant": "ABC_trial_week_1",
-    "last_saved_exercise": "romanian_deadlift_barbell",
+    "last_saved_exercise": "lateral_raise_ld1004",
     "last_saved_set": 3,
-    "sets_recorded": 7,
+    "sets_recorded": 10,
     "working_sets_saved": null,
-    "notes": "Belt Squat warmup classifications pending; first-time RDL 20x10 warmup,40x10x2. RDL complete for today unless user adds more."
+    "notes": "Belt squat разминка не уточнена; Romanian deadlift 20x10 разминка, 40x10x2; LD-1004 0x12 разминка, +5 кг СУММАРНО x10x2, третий попеременно каждой рукой."
   },
   "next_planned_session": {
     "date": "2026-12-16",
@@ -39,7 +39,7 @@
     "focus": "ноги, средняя и задняя дельта",
     "first_exercise": "belt_squat_machine",
     "fallback_first_exercise": "barbell_back_squat",
-    "next_exercise": "lateral_raise_dumbbell",
+    "next_exercise": "reverse_pec_deck",
     "pending_squat_confirmation": false
   },
   "continuity_rules": [
