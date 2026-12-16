@@ -189,9 +189,21 @@
       "name_ru": "Наклонный жим гантелей",
       "equipment": "dumbbells",
       "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "lateral_raise_ld1004",
+      "name_ru": "Махи в стороны на RealLeader LD-1004",
+      "equipment": "realleader_ld1004_lateral_raise_rear_deltoid",
+      "status": "seen_not_tried"
+    },
+    {
+      "id": "rear_deltoid_ld1004",
+      "name_ru": "Задняя дельта на RealLeader LD-1004",
+      "equipment": "realleader_ld1004_lateral_raise_rear_deltoid",
+      "status": "seen_not_tried"
     }
   ],
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось.",
   "status_definitions": {
     "confirmed": "Выполнялось или подтверждено",
