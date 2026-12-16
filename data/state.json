@@ -23,10 +23,12 @@
     "workout": "B",
     "program_version": 2,
     "variant": "ABC_trial_week_1",
-    "last_saved_exercise": null,
-    "working_sets_saved": 0,
-    "pending_entries": 1,
-    "pending_exercise": "squat_report_1"
+    "last_saved_exercise": "belt_squat_machine",
+    "last_saved_set": 4,
+    "sets_recorded": 4,
+    "set_roles": "not confirmed (warmup vs work)",
+    "working_sets_saved": null,
+    "pending_entries": 0
   },
   "next_planned_session": {
     "date": "2026-12-16",
@@ -39,7 +41,7 @@
     "first_exercise": "belt_squat_machine",
     "fallback_first_exercise": "barbell_back_squat",
     "next_exercise": "romanian_deadlift_barbell",
-    "pending_squat_confirmation": true
+    "pending_squat_confirmation": false
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
