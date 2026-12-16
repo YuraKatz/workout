@@ -15,9 +15,9 @@
     "program_version": 2,
     "variant": "ABC_trial_week_1",
     "status": "completed",
-    "reported_total_sets": 13,
-    "work_sets": "unconfirmed until Belt Squat sets classified",
-    "notes": "Rear pec deck 45x12x3; RDL 40x10x2; LD1004 5kg total plate x10x2. Belt Squat 30x10,60x12,80x12,100x12: warmup roles unknown."
+    "work_sets": 9,
+    "notes": "Belt Squat: 30×10, 60×12 подводящие; 80×12, 100×12 рабочие (классификация согласована по усмотрению ассистента). Румынская тяга 40×10×2, LD-1004 5×10×2, обратная бабочка 45×12×3.",
+    "warmup_sets": 4
   },
   "in_progress_session": null,
   "next_planned_session": {
