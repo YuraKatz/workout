@@ -1830,11 +1830,13 @@
           "sets": [
             {
               "weight_kg": 30,
-              "reps": 10
+              "reps": 10,
+              "warmup": true
             },
             {
               "weight_kg": 60,
-              "reps": 12
+              "reps": 12,
+              "warmup": true
             },
             {
               "weight_kg": 80,
@@ -1845,7 +1847,7 @@
               "reps": 12
             }
           ],
-          "note": "Пользователь подтвердил Belt Squat. 4 подхода 30×10,60×12,80×12,100×12; какие подводящие, не уточнено. Вес указан по дисплею/пользователю; не сравнивать со штангой."
+          "note": "30×10 — разминка; 60×12 — подводящий подход; 80×12 и 100×12 — рабочие. Разделение определено тренером-ассистентом с разрешения пользователя, а не подтверждено субъективной интенсивностью. Вес по отображению тренажёра."
         },
         {
           "exercise_id": "romanian_deadlift_barbell",
@@ -1910,10 +1912,9 @@
       "pending_exercise_entries": [],
       "completed_at": "2026-12-16",
       "reported_total_sets": 13,
-      "explicit_warmup_sets": 2,
-      "completed_working_sets": null,
-      "completed_working_sets_note": "Belt Squat 4 reported sets 30/60/80/100 kg: warm-up classification unconfirmed. Explicit warmups: Romanian Deadlift 20x10 and LD1004 0x12. At most 11 work sets if all Belt Squat sets were work; fewer if some are warmups.",
-      "note": "First day of revised ABC B. Belt Squat work/warmup set labels remain unconfirmed. New RDL 40kgx10x2; LD1004 machine 5kg total added plates x10x2; reverse pec deck 45kgx12x3. All actual sets recorded."
+      "explicit_warmup_sets": 4,
+      "completed_working_sets": 9,
+      "note": "Первая тренировка B новой A/B/C: Belt Squat два подводящих и два рабочих подхода (классификация по соглашению); румынская тяга 40×10×2; LD-1004 +5 кг суммарно ×10×2, последний поочерёдно; обратная бабочка 45×12×3."
     }
   ],
   "recording_rules": {
