@@ -1824,15 +1824,10 @@
       "variant": "ABC_trial_week_1",
       "status": "in_progress",
       "source_quality": "direct_chat_log",
-      "exercises": [],
-      "pending_exercise_entries": [
+      "exercises": [
         {
-          "local_id": "squat_report_1",
-          "candidate_exercise_ids": [
-            "belt_squat_machine",
-            "barbell_back_squat"
-          ],
-          "reported_sets": [
+          "exercise_id": "belt_squat_machine",
+          "sets": [
             {
               "weight_kg": 30,
               "reps": 10
@@ -1850,10 +1845,10 @@
               "reps": 12
             }
           ],
-          "classification": "unconfirmed_equipment_and_warmup_status",
-          "note": "Пользователь сообщил последовательность 30×10,60×12,80×12,100×12 после предложенного выбора Belt Squat или приседа со штангой. До подтверждения нельзя приписывать эти значения конкретному тренажёру или обозначать разминку."
+          "note": "Пользователь подтвердил Belt Squat. 4 подхода 30×10,60×12,80×12,100×12; какие подводящие, не уточнено. Вес указан по дисплею/пользователю; не сравнивать со штангой."
         }
-      ]
+      ],
+      "pending_exercise_entries": []
     }
   ],
   "recording_rules": {
