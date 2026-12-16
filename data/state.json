@@ -23,12 +23,11 @@
     "workout": "B",
     "program_version": 2,
     "variant": "ABC_trial_week_1",
-    "last_saved_exercise": "belt_squat_machine",
-    "last_saved_set": 4,
-    "sets_recorded": 4,
-    "set_roles": "not confirmed (warmup vs work)",
+    "last_saved_exercise": "romanian_deadlift_barbell",
+    "last_saved_set": 2,
+    "sets_recorded": 6,
     "working_sets_saved": null,
-    "pending_entries": 0
+    "notes": "Belt squat warmup roles unconfirmed; Romanian deadlift 20×10 warmup and 40×10 first working set"
   },
   "next_planned_session": {
     "date": "2026-12-16",
