@@ -1822,7 +1822,7 @@
       "workout": "B",
       "program_version": 2,
       "variant": "ABC_trial_week_1",
-      "status": "in_progress",
+      "status": "completed",
       "source_quality": "direct_chat_log",
       "exercises": [
         {
@@ -1888,9 +1888,32 @@
             }
           ],
           "notes": "RealLeader LD-1004 lateral raise, 5 кг — СУММА добавленных блинов на обеих сторонах, не вес одной стороны; рычаги имеют собственное сопротивление, не учтено. Третий подход попеременно каждой рукой. 0 кг без блинов — разминка. Выполнено вместо махов гантелями."
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
         }
       ],
-      "pending_exercise_entries": []
+      "pending_exercise_entries": [],
+      "completed_at": "2026-12-16",
+      "reported_total_sets": 13,
+      "explicit_warmup_sets": 2,
+      "completed_working_sets": null,
+      "completed_working_sets_note": "Belt Squat 4 reported sets 30/60/80/100 kg: warm-up classification unconfirmed. Explicit warmups: Romanian Deadlift 20x10 and LD1004 0x12. At most 11 work sets if all Belt Squat sets were work; fewer if some are warmups.",
+      "note": "First day of revised ABC B. Belt Squat work/warmup set labels remain unconfirmed. New RDL 40kgx10x2; LD1004 machine 5kg total added plates x10x2; reverse pec deck 45kgx12x3. All actual sets recorded."
     }
   ],
   "recording_rules": {
