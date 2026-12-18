@@ -1923,7 +1923,23 @@
       "variant": "coach_original_C_trial",
       "status": "in_progress",
       "source_quality": "direct_chat_log",
-      "exercises": [],
+      "exercises": [
+        {
+          "exercise_id": "incline_dumbbell_bench_press",
+          "sets": [
+            {
+              "weight_kg": 7.5,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 12
+            }
+          ],
+          "note": "Наклон 45°, вес каждой гантели. Пользователь сообщил, что 12.5×12 далось легко."
+        }
+      ],
       "session_plan_override": {
         "source": "data/trainer_proposals/2026-12-11.json",
         "status": "original_coach_C_for_december_18_only",
