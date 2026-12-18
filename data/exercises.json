@@ -201,9 +201,21 @@
       "name_ru": "Задняя дельта на RealLeader LD-1004",
       "equipment": "realleader_ld1004_lateral_raise_rear_deltoid",
       "status": "seen_not_tried"
+    },
+    {
+      "id": "neutral_grip_machine_row",
+      "name_ru": "Горизонтальная тяга в тренажёре нейтральным молотковым хватом (по программе тренера)",
+      "equipment": "machine",
+      "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "dumbbell_french_press",
+      "name_ru": "Французский жим/разгибание на трицепс с гантелями (по программе тренера)",
+      "equipment": "dumbbells",
+      "status": "planned_not_yet_logged"
     }
   ],
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось.",
   "status_definitions": {
     "confirmed": "Выполнялось или подтверждено",
