@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-16",
+  "updated_through": "2026-12-18",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -1915,6 +1915,15 @@
       "explicit_warmup_sets": 4,
       "completed_working_sets": 9,
       "note": "Первая тренировка B новой A/B/C: Belt Squat два подводящих и два рабочих подхода (классификация по соглашению); румынская тяга 40×10×2; LD-1004 +5 кг суммарно ×10×2, последний поочерёдно; обратная бабочка 45×12×3."
+    },
+    {
+      "date": "2026-12-18",
+      "workout": "C",
+      "program_version": 2,
+      "variant": "ABC_trial_week_1",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": []
     }
   ],
   "recording_rules": {
