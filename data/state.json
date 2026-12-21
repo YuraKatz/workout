@@ -10,40 +10,25 @@
     "date_only_legacy_history": "data/legacy_attendance.json"
   },
   "last_completed_session": {
-    "date": "2026-12-18",
-    "workout": "C",
-    "program_version": 2,
-    "variant": "coach_original_C_trial",
-    "status": "completed",
-    "work_sets": 21,
-    "warmup_sets": 1,
-    "notes": "21 подход по исходной тренерской C. Наклонный жим гантелей до 17,5×12; Pec Deck до 51×12×2; трицепс канат до 58×12. Тяга блока V-хватом вместо рычажной; французский жим EZ лёжа вместо гантелей."
-  },
-  "in_progress_session": {
     "date": "2026-12-21",
     "workout": "A",
     "program_version": 2,
     "variant": "coach_original_A_trial",
-    "planned_working_sets": 21,
-    "last_saved_exercise": "hammer_curl_dumbbell",
-    "last_saved_set": 3,
-    "working_sets_saved": 18,
-    "warmup_sets_saved": 1,
-    "plan_source": "data/trainer_proposals/2026-12-11.json"
+    "status": "completed",
+    "work_sets": 21,
+    "warmup_sets": 1,
+    "notes": "Полный объём тренера, 21 рабочий подход. Жим Смита до 40 кг добавленных блинов ×12 дважды, бабочка до 58×12 дважды, тяга одной гантели до 22,5×12 дважды, сгибание на нижнем блоке до 38×12 дважды."
   },
+  "in_progress_session": null,
   "next_planned_session": {
-    "date": "2026-12-21",
-    "workout": "A",
+    "date": "2026-12-23",
+    "workout": "B",
     "program_version": 2,
-    "kind": "coach_original_A_trial",
-    "status": "in_progress",
-    "base_working_sets": 21,
-    "focus": "грудь, спина, бицепс",
-    "first_exercise": "smith_bench_press",
-    "note": "Пользователь 21 декабря явно выбрал исходную тренировку A тренера без сокращения подходов: 7 упражнений × 3 подхода. Не менять глобальную program.json; это выбор на текущую тренировку.",
-    "plan_source": "data/trainer_proposals/2026-12-11.json",
-    "planned_working_sets": 21,
-    "next_exercise": "low_cable_biceps_curl"
+    "kind": "ABC_trial_week_2",
+    "status": "planned_no_sets_reported",
+    "focus": "ноги, средняя и задняя дельты",
+    "first_exercise": "leg_extension",
+    "note": "Полный или адаптированный объём B не выбран на 23 декабря; уточнять до начала. Не считать план выполненным до отчёта пользователя."
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
