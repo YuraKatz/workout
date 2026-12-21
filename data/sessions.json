@@ -2142,6 +2142,23 @@
           ],
           "note": "0×12 — пустой гриф разминка; 30×12, 40×12 и 40×12 — рабочие подходы. Кг — общий вес добавленных блинов, без массы грифа; масса грифа неизвестна.",
           "load_unit": "total_added_plates_both_sides_excluding_smith_bar_kg"
+        },
+        {
+          "exercise_id": "pec_deck_chest",
+          "sets": [
+            {
+              "weight_kg": 51,
+              "reps": 12
+            },
+            {
+              "weight_kg": 58,
+              "reps": 12
+            },
+            {
+              "weight_kg": 58,
+              "reps": 12
+            }
+          ]
         }
       ],
       "session_plan_override": {
