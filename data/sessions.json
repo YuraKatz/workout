@@ -2177,6 +2177,25 @@
             }
           ],
           "note": "Все три подхода с помощью 51 кг, на максимум по программе тренера."
+        },
+        {
+          "exercise_id": "lat_pulldown_close_neutral",
+          "sets": [
+            {
+              "weight_kg": 51,
+              "reps": 12
+            },
+            {
+              "weight_kg": 58,
+              "reps": 10
+            },
+            {
+              "weight_kg": 51,
+              "reps": 12
+            }
+          ],
+          "attachment": "metal triangle V handle (ידית משולש)",
+          "note": "Вертикальная тяга узким нейтральным хватом, металлическая треугольная рукоятка подтверждена фото пользователя."
         }
       ],
       "session_plan_override": {
