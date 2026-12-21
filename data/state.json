@@ -25,9 +25,9 @@
     "program_version": 2,
     "variant": "coach_original_A_trial",
     "planned_working_sets": 21,
-    "last_saved_exercise": "one_arm_dumbbell_row",
+    "last_saved_exercise": "hammer_curl_dumbbell",
     "last_saved_set": 3,
-    "working_sets_saved": 15,
+    "working_sets_saved": 18,
     "warmup_sets_saved": 1,
     "plan_source": "data/trainer_proposals/2026-12-11.json"
   },
@@ -43,7 +43,7 @@
     "note": "Пользователь 21 декабря явно выбрал исходную тренировку A тренера без сокращения подходов: 7 упражнений × 3 подхода. Не менять глобальную program.json; это выбор на текущую тренировку.",
     "plan_source": "data/trainer_proposals/2026-12-11.json",
     "planned_working_sets": 21,
-    "next_exercise": "hammer_curl_dumbbell"
+    "next_exercise": "low_cable_biceps_curl"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
