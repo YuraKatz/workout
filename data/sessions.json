@@ -2159,6 +2159,24 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 51,
+              "reps": 10
+            },
+            {
+              "assistance_kg": 51,
+              "reps": 10
+            },
+            {
+              "assistance_kg": 51,
+              "reps": 7
+            }
+          ],
+          "note": "Все три подхода с помощью 51 кг, на максимум по программе тренера."
         }
       ],
       "session_plan_override": {
