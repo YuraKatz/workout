@@ -10,39 +10,27 @@
     "date_only_legacy_history": "data/legacy_attendance.json"
   },
   "last_completed_session": {
-    "date": "2026-12-21",
-    "workout": "A",
-    "program_version": 2,
-    "variant": "coach_original_A_trial",
-    "status": "completed",
-    "work_sets": 21,
-    "warmup_sets": 1,
-    "notes": "Полный объём тренера, 21 рабочий подход. Жим Смита до 40 кг добавленных блинов ×12 дважды, бабочка до 58×12 дважды, тяга одной гантели до 22,5×12 дважды, сгибание на нижнем блоке до 38×12 дважды."
-  },
-  "in_progress_session": {
     "date": "2026-12-25",
     "workout": "C",
     "program_version": 2,
     "variant": "coach_original_C_trial",
-    "planned_working_sets": 21,
-    "last_saved_exercise": "rope_triceps_pushdown",
-    "last_saved_set": 2,
-    "working_sets_saved": 20,
-    "warmup_sets_saved": 1,
-    "plan_source": "data/trainer_proposals/2026-12-11.json"
+    "status": "completed",
+    "work_sets": 21,
+    "warmup_sets": 1,
+    "notes": "21 рабочих подход; жим гантелей 20×12×2, бабочка 58×12×3, гравитрон 51 помощи 10/10/9, вертикальная тяга 58×12×3, тяга V 51×12/58×12×2, французский W/EZ 25×12×3, трицепс 51×12/58×12/51×9."
   },
+  "in_progress_session": null,
   "next_planned_session": {
-    "date": "2026-12-25",
-    "workout": "C",
+    "date": "2026-12-28",
+    "workout": "A",
     "program_version": 2,
-    "kind": "coach_original_C_trial",
-    "status": "in_progress",
-    "planned_working_sets": 21,
-    "focus": "грудь, спина, трицепс",
-    "first_exercise": "incline_dumbbell_bench_press",
+    "kind": "coach_original_A_trial",
+    "status": "planned_no_sets_reported",
+    "focus": "грудь, спина, бицепс",
+    "first_exercise": "smith_bench_press",
     "plan_source": "data/trainer_proposals/2026-12-11.json",
-    "note": "По просьбе пользователя в пятницу 25 декабря проводим C вместо пропущенной среды B; B 23 декабря пропущена, не считать выполненной. Сохранён календарный A/ср B/пт C подход. 7×3 рабочих подхода. Не начинать записывать подходы без фактических результатов.",
-    "next_exercise": "rope_triceps_pushdown"
+    "planned_working_sets": 21,
+    "note": "Следующий плановый день — понедельник A; 23 декабря B пропущена, не считать выполненной. Не регистрировать подходы до сообщений пользователя."
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
