@@ -42,7 +42,7 @@
     "first_exercise": "incline_dumbbell_bench_press",
     "plan_source": "data/trainer_proposals/2026-12-11.json",
     "note": "По просьбе пользователя в пятницу 25 декабря проводим C вместо пропущенной среды B; B 23 декабря пропущена, не считать выполненной. Сохранён календарный A/ср B/пт C подход. 7×3 рабочих подхода. Не начинать записывать подходы без фактических результатов.",
-    "next_exercise": "dumbbell_french_press"
+    "next_exercise": "lying_ez_triceps_extension"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
