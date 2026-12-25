@@ -2348,6 +2348,16 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "assisted_pullup_gravitron",
+          "sets": [
+            {
+              "assistance_kg": 51,
+              "reps": 10
+            }
+          ],
+          "note": "Гравитрон, 51 кг помощи; первый подход на максимум чистых повторений."
         }
       ],
       "session_plan_override": {
