@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-21",
+  "updated_through": "2026-12-25",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -2300,6 +2300,73 @@
       "completed_working_sets": 21,
       "explicit_warmup_sets": 1,
       "note": "Полная тренировка A по программе тренера: 7 упражнений × 3 рабочих подхода. Жим в Смите (добавленные блины без грифа) до 40×12×2; Pec Deck до 58×12×2; подтягивания в гравитроне 51 кг помощи ×10,10,7; узкая вертикальная тяга с треугольной рукояткой; тяга гантели до 22,5×12×2; молотки 10×12×3; бицепс на нижнем блоке до 38×12×2."
+    },
+    {
+      "date": "2026-12-25",
+      "workout": "C",
+      "program_version": 2,
+      "variant": "coach_original_C_trial",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": [
+        {
+          "exercise_id": "incline_dumbbell_bench_press",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 12,
+              "warmup": true
+            }
+          ],
+          "note": "Жим гантелей на скамье под 45°, вес каждой гантели. Первый подход 10×12 явно назначен как разминка."
+        }
+      ],
+      "session_plan_override": {
+        "source": "data/trainer_proposals/2026-12-11.json",
+        "status": "original_coach_C_for_december_25_only",
+        "planned_working_sets": 21,
+        "sequence": [
+          {
+            "id": "incline_dumbbell_bench_press",
+            "sets": 3,
+            "reps": 10,
+            "setup": "45°"
+          },
+          {
+            "id": "pec_deck_chest",
+            "sets": 3,
+            "reps": 12
+          },
+          {
+            "id": "assisted_pullup_gravitron",
+            "sets": 3,
+            "reps": "max"
+          },
+          {
+            "id": "lat_pulldown",
+            "sets": 3,
+            "reps": 12,
+            "setup": "широкий хват"
+          },
+          {
+            "id": "neutral_grip_machine_row",
+            "sets": 3,
+            "reps": 12,
+            "setup": "молотковый нейтральный хват"
+          },
+          {
+            "id": "dumbbell_french_press",
+            "sets": 3,
+            "reps": 10
+          },
+          {
+            "id": "triceps_pushdown_upper_cable",
+            "sets": 3,
+            "reps": 10
+          }
+        ],
+        "instruction": "По просьбе пользователя тренировка C в пятницу вместо пропущенной B. Схема тренера 7×3. Варианты рукояток и замену французского жима согласовывать по ходу. Записывать только фактически выполненные подходы."
+      }
     }
   ],
   "recording_rules": {
