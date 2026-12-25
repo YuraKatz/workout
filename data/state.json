@@ -26,8 +26,8 @@
     "variant": "coach_original_C_trial",
     "planned_working_sets": 21,
     "last_saved_exercise": "lat_pulldown",
-    "last_saved_set": 2,
-    "working_sets_saved": 11,
+    "last_saved_set": 3,
+    "working_sets_saved": 12,
     "warmup_sets_saved": 1,
     "plan_source": "data/trainer_proposals/2026-12-11.json"
   },
@@ -42,7 +42,7 @@
     "first_exercise": "incline_dumbbell_bench_press",
     "plan_source": "data/trainer_proposals/2026-12-11.json",
     "note": "По просьбе пользователя в пятницу 25 декабря проводим C вместо пропущенной среды B; B 23 декабря пропущена, не считать выполненной. Сохранён календарный A/ср B/пт C подход. 7×3 рабочих подхода. Не начинать записывать подходы без фактических результатов.",
-    "next_exercise": "lat_pulldown"
+    "next_exercise": "neutral_grip_machine_row"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
