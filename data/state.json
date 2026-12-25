@@ -19,18 +19,30 @@
     "warmup_sets": 1,
     "notes": "Полный объём тренера, 21 рабочий подход. Жим Смита до 40 кг добавленных блинов ×12 дважды, бабочка до 58×12 дважды, тяга одной гантели до 22,5×12 дважды, сгибание на нижнем блоке до 38×12 дважды."
   },
-  "in_progress_session": null,
+  "in_progress_session": {
+    "date": "2026-12-25",
+    "workout": "C",
+    "program_version": 2,
+    "variant": "coach_original_C_trial",
+    "planned_working_sets": 21,
+    "last_saved_exercise": "incline_dumbbell_bench_press",
+    "last_saved_set": 1,
+    "working_sets_saved": 0,
+    "warmup_sets_saved": 1,
+    "plan_source": "data/trainer_proposals/2026-12-11.json"
+  },
   "next_planned_session": {
     "date": "2026-12-25",
     "workout": "C",
     "program_version": 2,
     "kind": "coach_original_C_trial",
-    "status": "planned_no_sets_reported",
+    "status": "in_progress",
     "planned_working_sets": 21,
     "focus": "грудь, спина, трицепс",
     "first_exercise": "incline_dumbbell_bench_press",
     "plan_source": "data/trainer_proposals/2026-12-11.json",
-    "note": "По просьбе пользователя в пятницу 25 декабря проводим C вместо пропущенной среды B; B 23 декабря пропущена, не считать выполненной. Сохранён календарный A/ср B/пт C подход. 7×3 рабочих подхода. Не начинать записывать подходы без фактических результатов."
+    "note": "По просьбе пользователя в пятницу 25 декабря проводим C вместо пропущенной среды B; B 23 декабря пропущена, не считать выполненной. Сохранён календарный A/ср B/пт C подход. 7×3 рабочих подхода. Не начинать записывать подходы без фактических результатов.",
+    "next_exercise": "incline_dumbbell_bench_press"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
