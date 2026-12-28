@@ -2514,6 +2514,14 @@
             {
               "added_plate_weight_kg": 40,
               "reps": 12
+            },
+            {
+              "added_plate_weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "added_plate_weight_kg": 45,
+              "reps": 10
             }
           ],
           "load_unit": "total_added_plates_both_sides_excluding_smith_bar_kg",
