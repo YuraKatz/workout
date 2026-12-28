@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-25",
+  "updated_through": "2026-12-28",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -2494,6 +2494,76 @@
       "completed_working_sets": 21,
       "explicit_warmup_sets": 1,
       "note": "Полная тренировка C по плану тренера, 21 рабочий подход. Наклонный жим гантелей до 20 кг на каждую руку ×12 дважды, бабочка 58×12×3, гравитрон помощь 51 кг: 10/10/9, широкая вертикальная тяга 58×12×3; нижний блок V-рукояткой согласован с тренером вместо рычажного, 51×12/58×12×2; французский жим лёжа W/EZ-гриф 25×12×3 согласован с тренером; верхний блок трицепс 51×12/58×12 (тяжело)/51×9."
+    },
+    {
+      "date": "2026-12-28",
+      "workout": "A",
+      "program_version": 2,
+      "variant": "coach_original_A_trial",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": [
+        {
+          "exercise_id": "smith_bench_press",
+          "sets": [
+            {
+              "added_plate_weight_kg": 0,
+              "reps": 12,
+              "warmup": true
+            },
+            {
+              "added_plate_weight_kg": 40,
+              "reps": 12
+            }
+          ],
+          "load_unit": "total_added_plates_both_sides_excluding_smith_bar_kg",
+          "note": "0×12 — пустой гриф разминка; 40×12 — первый рабочий подход. Масса грифа не учитывается, кг — сумма добавленных блинов."
+        }
+      ],
+      "session_plan_override": {
+        "source": "data/trainer_proposals/2026-12-11.json",
+        "status": "original_coach_A_for_december_28_only",
+        "planned_working_sets": 21,
+        "sequence": [
+          {
+            "id": "smith_bench_press",
+            "sets": 3,
+            "reps": 10
+          },
+          {
+            "id": "pec_deck_chest",
+            "sets": 3,
+            "reps": 12
+          },
+          {
+            "id": "assisted_pullup_gravitron",
+            "sets": 3,
+            "reps": "max"
+          },
+          {
+            "id": "lat_pulldown_close_neutral",
+            "sets": 3,
+            "reps": 12,
+            "setup": "треугольная рукоятка"
+          },
+          {
+            "id": "one_arm_dumbbell_row",
+            "sets": 3,
+            "reps": 10
+          },
+          {
+            "id": "hammer_curl_dumbbell",
+            "sets": 3,
+            "reps": 10
+          },
+          {
+            "id": "low_cable_biceps_curl",
+            "sets": 3,
+            "reps": 10
+          }
+        ],
+        "instruction": "По просьбе пользователя A по исходной схеме тренера, 7×3 рабочих. Все разминки учитываются отдельно. Только фактически сообщённые результаты."
+      }
     }
   ],
   "recording_rules": {
