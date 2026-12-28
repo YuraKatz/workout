@@ -2562,6 +2562,17 @@
             }
           ],
           "note": "Три подхода на гравитроне при помощи 51 кг, технически чистые повторения; пользователь отметил недостаток бодрости сегодня."
+        },
+        {
+          "exercise_id": "lat_pulldown_close_neutral",
+          "sets": [
+            {
+              "weight_kg": 51,
+              "reps": 12
+            }
+          ],
+          "attachment": "wide angled metal neutral-grip handle with hand guards, slightly wider than standard triangle V",
+          "note": "На верхнем блоке использована более широкая металлическая рукоятка с нейтральным хватом вместо занятой узкой треугольной; по фото пользователя. Вес 51 кг, 12 повторений."
         }
       ],
       "session_plan_override": {
