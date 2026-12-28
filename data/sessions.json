@@ -2568,11 +2568,17 @@
           "sets": [
             {
               "weight_kg": 51,
-              "reps": 12
+              "reps": 12,
+              "attachment": "wider angled metal neutral-grip handle"
+            },
+            {
+              "weight_kg": 51,
+              "reps": 12,
+              "attachment": "standard narrow triangle V-handle"
             }
           ],
-          "attachment": "wide angled metal neutral-grip handle with hand guards, slightly wider than standard triangle V",
-          "note": "На верхнем блоке использована более широкая металлическая рукоятка с нейтральным хватом вместо занятой узкой треугольной; по фото пользователя. Вес 51 кг, 12 повторений."
+          "attachment": "Смена рукоятки: подход 1 — металлическая более широкая; подход 2 — стандартная узкая треугольная V.",
+          "note": "Верхний блок. Пользователь после первого подхода перешёл на обычную узкую V-рукоятку; не смешивать показатели без отметки рукоятки."
         }
       ],
       "session_plan_override": {
