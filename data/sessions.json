@@ -2500,7 +2500,7 @@
       "workout": "A",
       "program_version": 2,
       "variant": "coach_original_A_trial",
-      "status": "in_progress",
+      "status": "pending_reconciliation",
       "source_quality": "direct_chat_log",
       "exercises": [
         {
@@ -2683,7 +2683,57 @@
         }
       ],
       "unattributed_set_note": "User reported '38x12 38x12 38x12' in next chat. Likely final low-cable biceps curl based on sequence, but exercise identity NOT explicitly confirmed; don't silently attach to exercise or claim all 21 assigned.",
-      "recording_status": "needs_exercise_identity_confirmation"
+      "recording_status": "needs_exercise_identity_confirmation",
+      "reconciliation_note": "Superseded as active session by explicitly started 2026-12-30 B; 18 attributed and 3 unattributed sets preserved. Completion not asserted."
+    },
+    {
+      "date": "2026-12-30",
+      "workout": "B",
+      "program_version": 4,
+      "variant": "adapted_B3_shoulder_focus",
+      "status": "in_progress",
+      "source_quality": "direct_chat_log",
+      "exercises": [],
+      "session_plan_override": {
+        "source": "data/program.json",
+        "status": "user_approved_B3_0",
+        "planned_working_sets": 13,
+        "optional_working_sets": 2,
+        "sequence": [
+          {
+            "id": "belt_squat_machine",
+            "sets": 3,
+            "reps": "10-12"
+          },
+          {
+            "id": "seated_leg_curl_machine",
+            "sets": 2,
+            "reps": "10-15"
+          },
+          {
+            "id": "lateral_raise_dumbbell",
+            "sets": 3,
+            "reps": "12-15"
+          },
+          {
+            "id": "reverse_pec_deck",
+            "sets": 3,
+            "reps": "12-15"
+          },
+          {
+            "id": "cable_shoulder_external_rotation",
+            "sets": 2,
+            "reps": "12-15"
+          },
+          {
+            "id": "lateral_raise_ld1004",
+            "sets": 2,
+            "reps": "12-15",
+            "optional": true
+          }
+        ]
+      },
+      "note": "Session started by explicit user request; no performed sets reported yet. Beginning with Belt Squat; loads to be selected on site."
     }
   ],
   "recording_rules": {
