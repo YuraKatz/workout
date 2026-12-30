@@ -2,7 +2,7 @@
   "schema_version": 1,
   "received_on": "2026-12-11",
   "source": "Фотография таблицы тренера на иврите, присланная пользователем",
-  "status": "external_trainer_proposal_not_activated",
+  "status": "activated_as_coach_original_ABC_on_2026-12-18",
   "workout_type": "A/B/C (3 колонки; график дней на фото не указан)",
   "source_notes": "Каждый день содержит 7 упражнений × 3 подхода = 21 подход; 3 дня = 63 подхода. В гравитроне указано 3×max, остальные повторы на фото. Перевод терминов по изображению; модель тренажёра не подтверждена.",
   "workouts": {
@@ -150,6 +150,11 @@
   },
   "coach_comparison": {
     "existing_program": "data/program.json",
-    "note": "Это отдельное предложение персонального тренера; действующая A/B программа НЕ заменена. Объём 63 сета/неделю против типично 43–45 в A/B (зависит от пятницы). Включает прямую работу задней поверхности бедра и икр, но много нагрузки на ноги и 3xmax на гравитроне. Требуется согласование перед переходом."
+    "note": "Historical comparison only. Proposal is activated; data/program.json is canonical active plan. Reduced ABC preserved in archive."
+  },
+  "activation": {
+    "effective_date": "2026-12-18",
+    "active_program_path": "data/program.json",
+    "decision": "User elected full original 7x3 coach program rather than reduced 40-set/week trial; observed full A/C sessions."
   }
 }
