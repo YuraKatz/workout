@@ -2782,7 +2782,9 @@
             {
               "weight_kg": 4.5,
               "reps": 12,
-              "note": "User reported 4.5×12; whether both arms completed is not explicitly confirmed."
+              "note": "User confirmed 4.5kg×12 on EACH arm separately; first set, not two separate work sets.",
+              "technique": "one_arm_at_a_time",
+              "reps_per_arm": 12
             }
           ]
         }
