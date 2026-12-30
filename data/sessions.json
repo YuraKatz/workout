@@ -2741,6 +2741,13 @@
               "technique": "one_arm_at_a_time",
               "reps_per_arm": 12,
               "note": "User states 5kg, each arm separately, more comfortable. Amount of total plates vs per-arm resistance not reconfirmed; retain displayed 5 kg without doubling."
+            },
+            {
+              "added_plate_weight_kg": 5,
+              "reps": 12,
+              "technique": "one_arm_at_a_time",
+              "reps_per_arm": 12,
+              "note": "5 kg displayed load, 12 repetitions each arm individually"
             }
           ],
           "note": "Substitutes dumbbell lateral raises in current B3 plan. User prefers unilateral execution."
