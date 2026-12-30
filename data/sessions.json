@@ -2724,6 +2724,10 @@
               "weight_kg": 38,
               "reps": 12,
               "note": "Assumed seated leg curl from immediately preceding exercise context; can correct if different."
+            },
+            {
+              "weight_kg": 38,
+              "reps": 12
             }
           ]
         }
