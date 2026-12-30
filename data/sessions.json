@@ -2758,6 +2758,15 @@
             }
           ],
           "note": "Substitutes dumbbell lateral raises in current B3 plan. User prefers unilateral execution."
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "sets": [
+            {
+              "weight_kg": 38,
+              "reps": 12
+            }
+          ]
         }
       ],
       "session_plan_override": {
