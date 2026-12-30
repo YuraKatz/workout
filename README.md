@@ -1,24 +1,28 @@
-# Workout — архив и живая программа тренировок
+# Workout — persistent ChatGPT training journal
 
-**Это не приложение.** GitHub — постоянный журнал для тренировок через ChatGPT.
+**Current active plan:** original personal trainer **A/B/C**, 7 exercises × 3 working sets per day (21 per session). Monday/Wednesday/Friday is the intended schedule; actual rotation follows completed sessions.
 
-## Начать здесь
-**[START_HERE.md](START_HERE.md)** — единая точка входа в новый чат. Для AI-ассистента: **[AGENTS.md](AGENTS.md)**.
+## New chat? [START_HERE.md](START_HERE.md)
+Prompt: **«Открой GitHub `YuraKatz/workout/START_HERE.md` и продолжи тренировку. Записывай подходы в GitHub».**
 
-Для нового разговора: **«Открой GitHub `YuraKatz/workout/START_HERE.md` и продолжи мою тренировку. Записывай подходы в GitHub».**
+### Source of truth
+| Path | Purpose |
+|---|---|
+| [AGENTS.md](AGENTS.md) | Assistant instructions and write protocol |
+| [data/sessions.json](data/sessions.json) | **Actual sessions and reported sets; highest priority** |
+| [data/state.json](data/state.json) | Last/active/next checkpoint (rebuildable) |
+| [data/program.json](data/program.json) | **Active coach-original A/B/C** |
+| [data/trainer_proposals/2026-12-11.json](data/trainer_proposals/2026-12-11.json) | Trainer's original exercise list, preserved as evidence |
+| [data/exercises.json](data/exercises.json) | Canonical exercise IDs |
+| [data/equipment.json](data/equipment.json) | Confirmed/unverified gym equipment |
+| [data/program_archive/](data/program_archive/) | Outdated versions; never automatically active |
+| [data/legacy_attendance.json](data/legacy_attendance.json) | Earlier dates with no detailed set log |
 
-## Данные
-- [data/state.json](data/state.json) — текущая контрольная точка, следующая тренировка, отсутствие/наличие активной сессии
-- [data/sessions.json](data/sessions.json) — **13 полных тренировок** с 19.10 по 02.12.2026 и 194 рабочих подхода; сохраняется и будущая незавершённая тренировка
-- [data/legacy_attendance.json](data/legacy_attendance.json) — 22 исторические даты тренировок (август–октябрь), **без подходов**; часть дат пересекается с полным журналом
-- [data/program.json](data/program.json) — основной план A/B, расписание пн/ср/пт, пятничные варианты
-- [data/equipment.json](data/equipment.json) — 17 позиций оборудования: 15 подтверждённых использованием, 2 пока неподтверждённых
-- [data/exercises.json](data/exercises.json) — единые `exercise_id` и единицы измерения
+### Continuity rules
+Read real sessions **before** proposing a workout. If an earlier session is still marked `in_progress`, reconcile before creating a new one. Save after every reported set, not only at session end. On completion update the checkpoint. Do not invent unreported weights, reps, completion or exercise identification.
 
-## Принцип непрерывности
-Новый чат читает `sessions.json` **раньше**, чем предлагает новую программу. Если есть `in_progress`, продолжает её. Каждый полученный подход записывается сразу в GitHub. `state.json` — удобный указатель, но журнал — источник фактического состояния.
+### Current data-quality issue
+The 2026-12-28 workout A has 18 attributed working sets and three additional reported `38×12` sets, not explicitly linked to an exercise. This requires confirmation before finalizing.
 
-Завершённая сессия не перезаписывается, а следующая добавляется в конец. Изменение программы не переписывает прошлое. Новые предложенные тренажёры остаются `unverified` до фактического подтверждения.
-
-## Приватность
-**Репозиторий публичный.** Здесь только тренировочные данные, даты, упражнения и настройки. Не загружать медицинские сведения, личные фотографии или другие чувствительные данные. Когда репозиторий станет Private, правила приватности можно пересмотреть по запросу.
+### Privacy
+**Public repository.** Store training facts only, no sensitive health information, personal photos or private identifiers.
