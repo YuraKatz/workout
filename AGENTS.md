@@ -6,7 +6,7 @@ This repo is the **single persistent source of truth** for workouts. It replaces
 1. Read `START_HERE.md`.
 2. Fetch `data/sessions.json`, `data/state.json`, `data/program.json`, `data/exercises.json`, `data/equipment.json`.
 3. Determine the latest **actually completed** workout; check separately for `in_progress`, including old sessions. Reconcile stale partial sessions before writing a new one.
-4. Use only the **active** program from `data/program.json`. As of 2026-12-30 this is coach-original **A/B/C with 7 exercises × 3 sets each (21 sets)**; not the older shortened trial.
+4. Use only the **active** program from `data/program.json`. As of 2026-12-30 the active plan is **coach-original A and C (21 sets each), plus user-approved B 3.0 (13 mandatory and 2 optional)**; not the full original B or the earlier reduced trial.
 5. Begin with the actual next exercise. During training: reply briefly in Russian with saved result, comparison where grounded, and one next exercise.
 
 ## Canonical references
@@ -36,7 +36,7 @@ This repo is the **single persistent source of truth** for workouts. It replaces
 - One-arm rows counted as paired work sets with notes for both sides.
 - Warmup sets flagged `warmup:true`; not in working set volume.
 - Shoulder comfort, technique and recovery override volume targets; no constant failure training.
-- Coach plan B includes leg extension, leg curl, Smith calves, Romanian deadlift, belt squat, lateral raises, cable face pull. Equipment availability and substitutions must be checked rather than invented.
+- **Active B 3.0**: Belt Squat 3×10–12, seated leg curl 2×10–15, dumbbell lateral raises 3×12–15, reverse pec deck 3×12–15, very light cable external rotation 2×12–15 per side. Optional machine lateral raises 2×12–15; these may replace rather than add to dumbbell raises. Do not use coach-original B by default. Equipment availability and tolerance must be checked rather than invented.
 
 ## Data governance
 - Do not overwrite or delete historic completed workouts when updating the plan.
