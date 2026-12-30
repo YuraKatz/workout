@@ -237,9 +237,16 @@
       "name_ru": "Разгибание рук на верхнем блоке стоя",
       "equipment": "to_confirm",
       "status": "coach_plan_not_verified"
+    },
+    {
+      "id": "cable_shoulder_external_rotation",
+      "name_ru": "Наружная ротация плеча у корпуса на блоке",
+      "equipment": "cable",
+      "status": "planned_not_yet_logged",
+      "notes": "Very light resistance; rotator cuff control exercise"
     }
   ],
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-30",
   "instructions": "Каждое упражнение связано с реальным станком через data/equipment.json; proposed не значит доступно в зале или уже выполнялось.",
   "status_definitions": {
     "confirmed": "Выполнялось или подтверждено",
