@@ -2775,6 +2775,16 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exercise_id": "cable_shoulder_external_rotation",
+          "sets": [
+            {
+              "weight_kg": 4.5,
+              "reps": 12,
+              "note": "User reported 4.5×12; whether both arms completed is not explicitly confirmed."
+            }
+          ]
         }
       ],
       "session_plan_override": {
