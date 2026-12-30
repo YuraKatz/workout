@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
   "timezone": "Asia/Jerusalem",
   "source_of_truth": {
     "full_set_history": "data/sessions.json",
@@ -22,27 +22,21 @@
   "in_progress_session": {
     "date": "2026-12-28",
     "workout": "A",
-    "program_version": 2,
-    "variant": "coach_original_A_trial",
-    "planned_working_sets": 21,
-    "last_saved_exercise": "hammer_curl_dumbbell",
-    "last_saved_set": 3,
-    "working_sets_saved": 18,
-    "warmup_sets_saved": 1,
-    "plan_source": "data/trainer_proposals/2026-12-11.json"
+    "program_version": 3,
+    "variant": "coach_original_A",
+    "working_sets_assigned": 18,
+    "unattributed_sets_reported": 3,
+    "remaining_question": "Confirm whether 38×12×3 was low-cable biceps curl; then mark A completed after user confirmation.",
+    "plan_source": "data/program.json"
   },
   "next_planned_session": {
-    "date": "2026-12-28",
-    "workout": "A",
-    "program_version": 2,
-    "kind": "coach_original_A_trial",
-    "status": "in_progress",
-    "focus": "грудь, спина, бицепс",
-    "first_exercise": "smith_bench_press",
-    "plan_source": "data/trainer_proposals/2026-12-11.json",
+    "date": "2026-12-30",
+    "workout": "B",
+    "status": "planned_pending_reconciliation_of_A",
+    "focus": "Ноги, средняя и задняя дельта",
     "planned_working_sets": 21,
-    "note": "Следующий плановый день — понедельник A; 23 декабря B пропущена, не считать выполненной. Не регистрировать подходы до сообщений пользователя.",
-    "next_exercise": "low_cable_biceps_curl"
+    "first_exercise": "leg_extension_machine",
+    "note": "B follows A; A on Dec 28 has 18 attributed + 3 unattributed reported sets. Do not mislabel unconfirmed sets."
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
@@ -56,20 +50,22 @@
     "Составить фото-каталог реальных тренажёров зала: фото и модель пока отсутствуют, получать у пользователя при необходимости; публичную загрузку личных фото обсуждать отдельно.",
     "Новые High Row и наклонный Chest Press пока не подтверждены наличием в зале.",
     "Сила хвата/рукопожатия обсуждалась, но упражнения в программу ещё не включены.",
-    "A/B/C согласована как двухнедельная адаптированная проба. Программа тренера сохранена в data/trainer_proposals/2026-12-11.json; стандартная старая A/B в архиве. Проверять доступность Belt Squat и Smith Bench, начинать новые упражнения с лёгких проб."
+    "Confirm identity of 38×12×3 on 2026-12-28 before finalizing A.",
+    "Verify available machines for coach-original B before assigning loads."
   ],
   "privacy": "Репозиторий публичный. Не хранить в нём медицинские сведения, снимки людей, личные идентификаторы или конфиденциальные заметки.",
   "training_program": {
     "active": "ABC",
-    "status": "two_week_trial",
-    "start": "2026-12-14",
-    "next_after_A": "B",
-    "weekly_days": [
-      "Monday",
-      "Wednesday",
-      "Friday"
-    ],
+    "status": "active_coach_original",
+    "effective_date": "2026-12-18",
     "program_path": "data/program.json",
-    "previous_program": "data/program_archive/2026-12-11_AB.json"
+    "previous_program": "data/program_archive/2026-12-16_ABC_reduced.json",
+    "coach_source": "data/trainer_proposals/2026-12-11.json",
+    "working_sets_per_session": 21,
+    "rotation": [
+      "A",
+      "B",
+      "C"
+    ]
   }
 }
