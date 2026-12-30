@@ -33,10 +33,13 @@
     "date": "2026-12-30",
     "workout": "B",
     "status": "planned_pending_reconciliation_of_A",
-    "focus": "Ноги, средняя и задняя дельта",
-    "planned_working_sets": 21,
-    "first_exercise": "leg_extension_machine",
-    "note": "B follows A; A on Dec 28 has 18 attributed + 3 unattributed reported sets. Do not mislabel unconfirmed sets."
+    "focus": "Плечи + поддержание силы ног (B 3.0)",
+    "planned_working_sets": 13,
+    "first_exercise": "belt_squat_machine",
+    "note": "User-approved B3.0. Reconcile 2026-12-28 A pending 38×12×3 attribution before closing historical A.",
+    "optional_sets": 2,
+    "program_version": 4,
+    "plan_source": "data/program.json"
   },
   "continuity_rules": [
     "Первым делом читать AGENTS.md и data/sessions.json: если существует session.status=in_progress, продолжать именно её, а не открывать новую.",
@@ -56,16 +59,20 @@
   "privacy": "Репозиторий публичный. Не хранить в нём медицинские сведения, снимки людей, личные идентификаторы или конфиденциальные заметки.",
   "training_program": {
     "active": "ABC",
-    "status": "active_coach_original",
-    "effective_date": "2026-12-18",
+    "status": "active_A_C_coach_original_B_adapted_3_0",
+    "effective_date": "2026-12-30",
     "program_path": "data/program.json",
-    "previous_program": "data/program_archive/2026-12-16_ABC_reduced.json",
-    "coach_source": "data/trainer_proposals/2026-12-11.json",
-    "working_sets_per_session": 21,
+    "previous_program": "data/program_archive/2026-12-30_ABC_coach_original_full.json",
     "rotation": [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "working_sets": {
+      "A": 21,
+      "B": 13,
+      "C": 21
+    },
+    "B_optional_sets": 2
   }
 }
