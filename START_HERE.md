@@ -9,7 +9,7 @@ Say: **«Открой GitHub YuraKatz/workout/START_HERE.md. Продолжи п
 1. `AGENTS.md` — operational contract.
 2. `data/sessions.json` — all actual sets and session statuses (authoritative for completed work).
 3. `data/state.json` — checkpoint only; may be out of sync.
-4. `data/program.json` — **active coach-original A/B/C**, each day 7 exercises × 3 working sets, effective 2026-12-18.
+4. `data/program.json` — **active A/B/C: coach-original A and C (21 sets each), **adapted B 3.0** (13 mandatory + 2 optional), effective 2026-12-30.
 5. `data/exercises.json`, `data/equipment.json` — canonical IDs and confirmed gym inventory.
 6. `data/trainer_proposals/2026-12-11.json` — original trainer proposal, reference; do not confuse its old 'not activated' metadata with today's active status.
 7. `data/program_archive/` — historical programs, NEVER automatically active.
