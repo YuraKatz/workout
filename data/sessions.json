@@ -2748,6 +2748,13 @@
               "technique": "one_arm_at_a_time",
               "reps_per_arm": 12,
               "note": "5 kg displayed load, 12 repetitions each arm individually"
+            },
+            {
+              "added_plate_weight_kg": 5,
+              "reps": 12,
+              "technique": "one_arm_at_a_time",
+              "reps_per_arm": 12,
+              "note": "Third working set, same unilateral execution as previous two, from active context."
             }
           ],
           "note": "Substitutes dumbbell lateral raises in current B3 plan. User prefers unilateral execution."
