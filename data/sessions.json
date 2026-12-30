@@ -2693,7 +2693,18 @@
       "variant": "adapted_B3_shoulder_focus",
       "status": "in_progress",
       "source_quality": "direct_chat_log",
-      "exercises": [],
+      "exercises": [
+        {
+          "exercise_id": "belt_squat_machine",
+          "sets": [
+            {
+              "weight_kg": 60,
+              "reps": 12,
+              "warmup": true
+            }
+          ]
+        }
+      ],
       "session_plan_override": {
         "source": "data/program.json",
         "status": "user_approved_B3_0",
@@ -2733,7 +2744,7 @@
           }
         ]
       },
-      "note": "Session started by explicit user request; no performed sets reported yet. Beginning with Belt Squat; loads to be selected on site."
+      "note": "Belt Squat 60×12 warmup recorded from direct user report."
     }
   ],
   "recording_rules": {
