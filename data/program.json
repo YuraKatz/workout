@@ -1,12 +1,12 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "updated_at": "2026-12-30",
-  "status": "active",
-  "active_plan": "coach_original_ABC",
-  "effective_date": "2026-12-18",
+  "status": "active_adapted",
+  "active_plan": "coach_original_AC_adapted_B3",
+  "effective_date": "2026-12-30",
   "based_on": "data/trainer_proposals/2026-12-11.json",
-  "previous_version": "data/program_archive/2026-12-16_ABC_reduced.json",
-  "priority": "This file is the active program. Trainer proposal is immutable reference. Session-level override is the record of what was actually planned/executed on a given day.",
+  "previous_version": "data/program_archive/2026-12-30_ABC_coach_original_full.json",
+  "priority": "Active program: A and C unchanged from trainer; B is explicitly user-approved adaptation B3.0. Actual historic sessions remain unchanged.",
   "goal": "Визуально мощный верх тела: грудь, ширина/толщина спины, руки и плечи; ноги поддерживать и укреплять без приоритета объёма",
   "schedule": {
     "timezone": "Asia/Jerusalem",
@@ -23,11 +23,12 @@
     "rule": "Rotate A then B then C by actual completed sessions; skipped sessions are not completed. Dates are intentions, not proof of attendance."
   },
   "volume": {
-    "sets_per_exercise": 3,
-    "exercises_per_workout": 7,
-    "working_sets_per_workout": 21,
-    "planned_weekly_sets": 63,
-    "notes": "Warm-ups not included. Actual volume may be adjusted for recovery or pain; do not record unperformed sets."
+    "A": 21,
+    "B": 13,
+    "C": 21,
+    "weekly_planned_working_sets": 55,
+    "B_optional_extra_sets": 2,
+    "notes": "B has 13 prescribed sets (5 exercises), plus 2 optional lateral raise machine sets only if comfortable and recovering well. Warmups do not count. A and C each 21 working sets."
   },
   "workouts": {
     "A": {
@@ -85,58 +86,80 @@
       ]
     },
     "B": {
-      "focus": "Ноги, средняя и задняя дельта",
+      "focus": "Плечи + поддержание силы ног (B 3.0)",
+      "status": "user_approved_adaptation",
       "exercises": [
         {
-          "id": "leg_extension_machine",
-          "name_ru": "Разгибание ног в тренажёре",
+          "id": "belt_squat_machine",
+          "name_ru": "Присед с поясом Belt Squat",
           "sets": 3,
-          "target_reps": 12,
-          "source": "data/trainer_proposals/2026-12-11.json"
+          "target_reps": [
+            10,
+            12
+          ],
+          "notes": "Если станок отсутствует — выбрать комфортную подтвержденную замену, без выдуманных весов."
         },
         {
           "id": "seated_leg_curl_machine",
-          "name_ru": "Сгибание ног в тренажёре",
-          "sets": 3,
-          "target_reps": 12,
-          "source": "data/trainer_proposals/2026-12-11.json"
-        },
-        {
-          "id": "smith_calf_raise",
-          "name_ru": "Подъём на носки в машине Смита",
-          "sets": 3,
-          "target_reps": 12,
-          "source": "data/trainer_proposals/2026-12-11.json"
-        },
-        {
-          "id": "romanian_deadlift_barbell",
-          "name_ru": "Румынская становая тяга со свободной штангой",
-          "sets": 3,
-          "target_reps": 8,
-          "source": "data/trainer_proposals/2026-12-11.json"
-        },
-        {
-          "id": "belt_squat_machine",
-          "name_ru": "Классический присед в машине с поясом (belt squat)",
-          "sets": 3,
-          "target_reps": 12,
-          "source": "data/trainer_proposals/2026-12-11.json"
+          "name_ru": "Сгибание ног сидя",
+          "sets": 2,
+          "target_reps": [
+            10,
+            15
+          ],
+          "notes": "Небольшой поддерживающий объём задней поверхности бедра; вес подбирать, не переносить с других машин."
         },
         {
           "id": "lateral_raise_dumbbell",
-          "name_ru": "Разведение рук в стороны стоя с гантелями",
+          "name_ru": "Махи гантелями в стороны",
           "sets": 3,
-          "target_reps": 12,
-          "source": "data/trainer_proposals/2026-12-11.json"
+          "target_reps": [
+            12,
+            15
+          ],
+          "notes": "Комфортная амплитуда, контролируемый темп, без рывков; при неприятных ощущениях остановить."
         },
         {
-          "id": "face_pull_cable",
-          "name_ru": "Горизонтальное разведение плеч с верхним блоком и канатами (вариант face pull)",
+          "id": "reverse_pec_deck",
+          "name_ru": "Обратная бабочка на заднюю дельту",
           "sets": 3,
-          "target_reps": 10,
-          "source": "data/trainer_proposals/2026-12-11.json"
+          "target_reps": [
+            12,
+            15
+          ],
+          "notes": "Использовать только комфортную амплитуду и контролируемое сопротивление."
+        },
+        {
+          "id": "cable_shoulder_external_rotation",
+          "name_ru": "Наружная ротация плеча на блоке",
+          "sets": 2,
+          "target_reps": [
+            12,
+            15
+          ],
+          "notes": "Очень лёгкая нагрузка, локоть у корпуса, на каждую руку. Работа на контроль ротаторной манжеты, не до отказа. Не делать при боли, ухудшении или слабости."
         }
-      ]
+      ],
+      "optional_exercises": [
+        {
+          "id": "lateral_raise_ld1004",
+          "name_ru": "Махи в тренажёре (необязательно)",
+          "sets": 2,
+          "target_reps": [
+            12,
+            15
+          ],
+          "notes": "Только при хорошей переносимости/восстановлении; можно использовать вместо махов с гантелями, не обязательно дублировать."
+        }
+      ],
+      "excluded_from_base": [
+        "leg_extension_machine",
+        "smith_calf_raise",
+        "romanian_deadlift_barbell",
+        "face_pull_cable"
+      ],
+      "rationale": "Приоритет — мотивирующая среда с поддержанием ног, развитием средней и задней дельты и лёгкой наружной ротацией. Оценить через 4 недели.",
+      "first_session_guidance": "Сперва проверить технику и подобрать стартовые веса; не переносить прежние нагрузки автоматически."
     },
     "C": {
       "focus": "Грудь, широкая спина, передняя дельта, трицепс",
@@ -203,6 +226,9 @@
     "Do not infer weight or reps from target. Record only dictated outcomes.",
     "Do not assume all prescribed exercises were actually completed.",
     "Protect shoulder comfort, technique and recovery. Avoid compulsory failure.",
-    "Never publish medical details in this public repo."
+    "Never publish medical details in this public repo.",
+    "B 3.0 accepted by user on 2026-12-30; do not revert to original trainer B unless explicitly requested.",
+    "Extra lateral raises optional, no mandatory overhead presses; load/ROM based on comfort.",
+    "Stop any movement provoking pain or noticeable loss of strength."
   ]
 }
