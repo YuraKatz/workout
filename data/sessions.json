@@ -2710,6 +2710,10 @@
               "weight_kg": 100,
               "reps": 12,
               "note": "User reports not difficult."
+            },
+            {
+              "weight_kg": 120,
+              "reps": 12
             }
           ]
         }
