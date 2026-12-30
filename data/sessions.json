@@ -2705,6 +2705,11 @@
             {
               "weight_kg": 80,
               "reps": 12
+            },
+            {
+              "weight_kg": 100,
+              "reps": 12,
+              "note": "User reports not difficult."
             }
           ]
         }
