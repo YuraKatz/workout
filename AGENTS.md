@@ -1,61 +1,45 @@
-# AGENTS.md — постоянные правила тренировочного репозитория
+# AGENTS.md — mandatory assistant contract
 
-Этот репозиторий не приложение. Он — **единственный постоянный источник истины** для планов, каталога станков и спортивного журнала.
+This repo is the **single persistent source of truth** for workouts. It replaces unreliable reconstruction from chat summaries and obsolete PDFs.
 
-## Правило старта новой беседы
-При обращении о тренировке:
-1. Открой `START_HERE.md` и `data/state.json`.
-2. Прочитай `data/sessions.json`, последние завершённые сессии и любую сессию со `status: in_progress`.
-3. Прочитай `data/program.json`, `data/exercises.json`, `data/equipment.json`. Уточни действующий режим программы и его версию: сейчас временный A/B/C с 14/12/14 рабочими подходами (с 14 декабря), старая A/B в архиве.
-4. Если есть `in_progress`, продолжи именно её с последнего сохранённого подхода.
-5. Иначе рассчитай следующую тренировку по действующему расписанию из `data/program.json` и последней реально **completed** тренировке, с учётом дня, самочувствия и фактической истории.
-6. В ответе начинай сразу с нужного плана или следующего упражнения — без повторных вопросов о фактах, уже имеющихся в репозитории.
+## On every new workout chat
+1. Read `START_HERE.md`.
+2. Fetch `data/sessions.json`, `data/state.json`, `data/program.json`, `data/exercises.json`, `data/equipment.json`.
+3. Determine the latest **actually completed** workout; check separately for `in_progress`, including old sessions. Reconcile stale partial sessions before writing a new one.
+4. Use only the **active** program from `data/program.json`. As of 2026-12-30 this is coach-original **A/B/C with 7 exercises × 3 sets each (21 sets)**; not the older shortened trial.
+5. Begin with the actual next exercise. During training: reply briefly in Russian with saved result, comparison where grounded, and one next exercise.
 
-## Правило записи — критично
-- **После каждого сообщения пользователя с результатом** немедленно выполняй запись в `data/sessions.json`, а не жди конца тренировки.
-- Если новая тренировка: создай сессию с датой ISO `YYYY-MM-DD` и `status: in_progress`, правильным типом A/B и массивом упражнений.
-- Сохраняй реальный вес, повторения, помощь гравитрона и разминочные подходы отдельно. Не додумывай непереданные подходы.
-- Не удаляй прошлые занятия. Обновляй существующий файл через GitHub `fetch_file` → его текущий blob SHA → `update_file`, без конкурирующих параллельных записей.
-- При завершении пометь сессию `completed`, после чего обнови `data/state.json`.
-- Если прервалось соединение, новая беседа обязана продолжить незавершённое; если `state.json` и `sessions.json` не совпадают, приоритет у журнала. Выбранный план после смены версии считывать из `data/program.json`.
-- Проверяй число записанных подходов и дату до подтверждения сохранения.
-- Если запись не удалась — **не говори «сохранено»**.
+## Canonical references
+- `data/program.json`: active workout structure.
+- `data/trainer_proposals/2026-12-11.json`: original coach table, reference. Its original proposal status is HISTORICAL and no longer the activation authority.
+- `data/program_archive/2026-12-16_ABC_reduced.json`: obsolete reduced A/B/C trial.
+- `data/program_archive/2026-12-11_AB.json`: older A/B.
+- `data/sessions.json`: actual, immutable-in-meaning completed sessions, plus unfinished sessions.
+- `data/state.json`: rebuildable checkpoint, secondary to sessions.
+- `data/exercises.json`: valid canonical IDs.
+- `data/equipment.json`: real gym equipment; distinguish confirmed from unverified.
 
-## Схема и качество данных
-- Один `exercise_id` должен соответствовать ключу в `data/exercises.json`.
-- Гравитрон: `assistance_kg:52` = помощь 52 кг (уменьшение помощи усложняет упражнение).
-- Тяга с опорой грудью: `weight_kg` = суммарная нагрузка на обе руки.
-- Гантели: `weight_kg` = вес **одной** гантели.
-- Для машин с плиточным стеком записывай отображаемые кг. Не сравнивай напрямую одинаковые цифры разных машин.
-- `warmup:true` только для явно указанной разминки. Иначе подход рабочий.
-- Сохраняй источник старых записей (`direct_chat_log` vs `chat_summary`); `legacy_attendance.json` содержит даты без рабочих подходов.
-- Нормализуй даты по `Asia/Jerusalem`, но не назначай пропущенным тренировкам даты по расписанию.
-- При смене амплитуды/хвата/настройки записывай отличия и **не называй новый результат равнозначным старому PR**.
+## Record each user message immediately
+- Fetch `data/sessions.json` and its latest SHA; update with full previous history retained and exactly the newly reported sets; confirm successful commit. No concurrent updates on same path.
+- Preserve provenance of `direct_chat_log`, `chat_summary`, and inferred/uncertain observations. Never turn an assumption into a confirmed logged set.
+- Do not mark an exercise or session complete on basis of planned volume alone.
+- For unassigned reported sets record `unattributed_reported_sets`; ask only when identity materially matters.
+- 2026-12-28 A: 18 attributed working sets; additionally reported `38×12` ×3, exact exercise not confirmed. It may correspond to low-cable biceps, but do not silently attach it without confirmation.
+- When finishing a workout set `completed` and update `data/state.json` using latest SHA, after sessions were saved; do not confuse planned next day with actual completed day.
+- For missing/unavailable connector or write failures, say so explicitly; never imply durable save.
 
-## Программирование тренировки
-- Основная цель: гипертрофия груди, широкой и толстой спины, плеч и рук; ноги преимущественно поддержание.
-- Активная проба с 14.12.2026: понедельник A (грудь, спина, бицепс), среда B (ноги, средняя/задняя дельта), пятница C (грудь, спина, трицепс), старт 14+12+14 = 40 подходов в неделю. Старая программа A/B сохранена в `data/program_archive/2026-12-11_AB.json`; не применять её по ошибке.
-- Стабильные якорные упражнения нужны для сравнения прогресса. При этом пользователю нужно **разумное разнообразие**: можно заменять 1–2 аксессуарных движения, если станок подтверждён, а цель и объём сохранены.
-- **Не меняй всю программу каждый раз** и не предлагай делать всегда только один канат. В актуальной пробной A/B/C смотреть упражнения исключительно в `data/program.json`, не по старым вариантам. Новые упражнения начинать с лёгких подводящих подходов.
-- Предпочтение — контролируемые повторения, комфортная амплитуда плеч; упражнения без боли, без резких скачков нагрузки и постоянного отказа.
-- Если общий результат резко просел, оцени сон/питание/нагрузку; адаптируй вес и при необходимости объём. Не настаивай на рекорде.
-- Если присед/бабочка заняты, меняй очередность, не теряй выполненные подходы. Подтверждай новые тренажёры в каталоге, **не считай предложенные подтверждёнными**.
-- Новый вид упражнения выбирай с учётом доступных станков, не по воображаемому ассортименту.
+## Exercise conventions
+- Gravitron: `assistance_kg: 51` is counterweight/help; LOWER assistance = harder.
+- Dumbbells: weight per dumbbell unless explicitly otherwise.
+- Smith: added plates may exclude carriage/bar weight; preserve original load convention.
+- Machine plate stacks are not directly comparable across stations.
+- One-arm rows counted as paired work sets with notes for both sides.
+- Warmup sets flagged `warmup:true`; not in working set volume.
+- Shoulder comfort, technique and recovery override volume targets; no constant failure training.
+- Coach plan B includes leg extension, leg curl, Smith calves, Romanian deadlift, belt squat, lateral raises, cable face pull. Equipment availability and substitutions must be checked rather than invented.
 
-## Каталог оборудования
-- `data/equipment.json`: статус `confirmed_used` означает реальное использование, `unverified` — гипотезу.
-- При новом фото или явном описании обновляй соответствующий станок: реальное название, тип нагрузки, доступные дискретные веса, настройку сиденья/ручек и тип упражнения.
-- Не придумывай бренд, модель, угол, количество блоков. Прежде чем сохранять фотографии в публичном репозитории, получи отдельное согласие.
-
-## Защита персональных данных
-Репозиторий **публичный**. Не записывай сюда лекарства, диагнозы, персональные характеристики/идентификаторы, исходные данные здоровья и частные фотографии. После перевода репозитория в Private можно отдельно обсудить расширение данных.
-
-## Проверка после каждого занятия
-- Число рабочих подходов; какие упражнения реально выполнены.
-- Сравнение идентичных упражнений и настроек с предыдущими сессиями.
-- Была ли боль или ненормальная слабость (о таком можно говорить в чате, не сохранять подробности в публичный репозиторий).
-- Следующий A/B и плановая дата с оговоркой, что это план, а не факт.
-- Обновление `state.json`, ссылки на запись в GitHub.
-
-## Манера общения
-Отвечай кратко и конкретно по-русски. Во время тренировки показывай записанный подход, краткое сравнение, **одно** следующее упражнение с весом/повторениями. Слушай корректировки без споров и не навязывай замену, пока это не улучшает реальную тренировку.
+## Data governance
+- Do not overwrite or delete historic completed workouts when updating the plan.
+- New program selection: update `data/program.json`, set effective date/status, archive its predecessor first, and update this contract if it references the plan.
+- Do not reuse a historic workout's load as an automatic starting load on a different machine.
+- This repository is PUBLIC: never record health conditions, medicines, private identifiable data or photographs of people.
