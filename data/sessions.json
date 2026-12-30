@@ -2701,6 +2701,10 @@
               "weight_kg": 60,
               "reps": 12,
               "warmup": true
+            },
+            {
+              "weight_kg": 80,
+              "reps": 12
             }
           ]
         }
