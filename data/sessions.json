@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "kg",
   "source": "Результаты, продиктованные пользователем в ChatGPT; непредоставленные разминочные подходы не додумываются",
-  "updated_through": "2026-12-28",
+  "updated_through": "2026-12-30",
   "sessions": [
     {
       "date": "2026-10-19",
@@ -2667,7 +2667,23 @@
           }
         ],
         "instruction": "По просьбе пользователя A по исходной схеме тренера, 7×3 рабочих. Все разминки учитываются отдельно. Только фактически сообщённые результаты."
-      }
+      },
+      "unattributed_reported_sets": [
+        {
+          "weight_kg": 38,
+          "reps": 12
+        },
+        {
+          "weight_kg": 38,
+          "reps": 12
+        },
+        {
+          "weight_kg": 38,
+          "reps": 12
+        }
+      ],
+      "unattributed_set_note": "User reported '38x12 38x12 38x12' in next chat. Likely final low-cable biceps curl based on sequence, but exercise identity NOT explicitly confirmed; don't silently attach to exercise or claim all 21 assigned.",
+      "recording_status": "needs_exercise_identity_confirmation"
     }
   ],
   "recording_rules": {
