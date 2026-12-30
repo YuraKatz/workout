@@ -1878,18 +1878,21 @@
               "technique": "both_arms"
             },
             {
-              "added_plate_weight_kg": 5,
+              "added_plate_weight_kg": 10,
               "reps": 10,
-              "technique": "both_arms"
+              "technique": "both_arms",
+              "added_plate_weight_per_side_kg": 5,
+              "note": "Corrected 2026-12-30 per user: 5 kg plates on EACH side (10 kg total)."
             },
             {
-              "added_plate_weight_kg": 5,
+              "added_plate_weight_kg": 10,
               "reps": 10,
               "technique": "one_arm_at_a_time",
-              "note": "Третий подход выполнялся каждой рукой отдельно; повторы 10."
+              "note": "Третий подход выполнялся каждой рукой отдельно; повторы 10. Corrected 2026-12-30 per user: 5 kg plates on EACH side (10 kg total).",
+              "added_plate_weight_per_side_kg": 5
             }
           ],
-          "notes": "RealLeader LD-1004 lateral raise, 5 кг — СУММА добавленных блинов на обеих сторонах, не вес одной стороны; рычаги имеют собственное сопротивление, не учтено. Третий подход попеременно каждой рукой. 0 кг без блинов — разминка. Выполнено вместо махов гантелями."
+          "notes": "RealLeader LD-1004 lateral raise: user clarified 2026-12-30 that 5 kg was added EACH SIDE (10 kg total), not 5 kg total; levers not included. Warmup 0x12 both arms; +5 kg per side x10 both arms, and +5 kg per side x10 one arm at a time."
         },
         {
           "exercise_id": "reverse_pec_deck",
