@@ -213,6 +213,30 @@
       "name_ru": "Французский жим/разгибание на трицепс с гантелями (по программе тренера)",
       "equipment": "dumbbells",
       "status": "planned_not_yet_logged"
+    },
+    {
+      "id": "leg_extension_machine",
+      "name_ru": "Разгибание ног в тренажёре",
+      "equipment": "to_confirm",
+      "status": "coach_plan_not_verified"
+    },
+    {
+      "id": "seated_leg_curl_machine",
+      "name_ru": "Сгибание ног в тренажёре",
+      "equipment": "to_confirm",
+      "status": "coach_plan_not_verified"
+    },
+    {
+      "id": "smith_calf_raise",
+      "name_ru": "Подъём на носки в машине Смита",
+      "equipment": "to_confirm",
+      "status": "coach_plan_not_verified"
+    },
+    {
+      "id": "triceps_pushdown_upper_cable",
+      "name_ru": "Разгибание рук на верхнем блоке стоя",
+      "equipment": "to_confirm",
+      "status": "coach_plan_not_verified"
     }
   ],
   "updated_at": "2026-12-18",
